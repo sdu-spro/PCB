@@ -2998,6 +2998,370 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SPRO3Library:VNH7070BASTR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 2.54 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VNH7070BASTR"
+				(at 3.048 7.112 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+				(at 2.286 -18.288 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VNH7070BASTR_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 11.43 -16.51)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VNH7070BASTR_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "GND_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "OUT_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "IN_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -7.62 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -10.16 0)
+					(length 2.54)
+					(name "IN_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -12.7 0)
+					(length 2.54)
+					(name "OUT_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -15.24 0)
+					(length 2.54)
+					(name "GND_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -15.24 0)
+					(length 2.54)
+					(name "GND_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -12.7 0)
+					(length 2.54)
+					(name "OUT_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 11.43 -10.16 0)
+					(length 2.54)
+					(name "PWM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -7.62 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -5.08 0)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 11.43 -2.54 0)
+					(length 2.54)
+					(name "SEL0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 0 0)
+					(length 2.54)
+					(name "OUT_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 2.54 0)
+					(length 2.54)
+					(name "GND_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Sensor_Energy:INA219AxD"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5720,6 +6084,129 @@
 		)
 	)
 	(symbol
+		(lib_id "SPRO3Library:VNH7070BASTR")
+		(at 73.66 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63189bc5-269c-4f9e-9c25-fab7c764c4e0")
+		(property "Reference" "U7"
+			(at 78.74 131.572 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VNH7070BASTR"
+			(at 70.104 144.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+			(at 75.946 144.018 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "16"
+			(uuid "87cb308d-5d51-4b62-98d8-e6cb59e76733")
+		)
+		(pin "2"
+			(uuid "f22e686c-f521-43c8-a9a7-8bb56e5ca68d")
+		)
+		(pin "9"
+			(uuid "189535ec-7c23-48ad-88d2-9b12866b1b0e")
+		)
+		(pin "11"
+			(uuid "56001911-e70a-4737-a532-8b2218e05255")
+		)
+		(pin "14"
+			(uuid "777d5c3e-3e9a-415e-9e6c-ce2142c501a3")
+		)
+		(pin "15"
+			(uuid "d3e72eec-e3c5-42ab-a5c4-743d4a350060")
+		)
+		(pin "1"
+			(uuid "c4468af9-adf8-4523-8ae5-79fcb77edfe3")
+		)
+		(pin "5"
+			(uuid "98c79674-ea2f-4c7d-8ff6-aac29414205a")
+		)
+		(pin "4"
+			(uuid "1248d951-c239-4c9e-9ba7-f1c2ae1b0731")
+		)
+		(pin "3"
+			(uuid "e2674e09-74f7-4397-9abc-a64404b7e050")
+		)
+		(pin "6"
+			(uuid "cc62b6f9-5ae9-41d4-924b-f8f47963b5c9")
+		)
+		(pin "7"
+			(uuid "2e340610-545f-4fa6-924b-4d4849df7671")
+		)
+		(pin "8"
+			(uuid "f0e924b3-c638-442d-adc8-b0f558749732")
+		)
+		(pin "10"
+			(uuid "cc22abea-b7ce-486c-85f4-eb5db5bf55f8")
+		)
+		(pin "12"
+			(uuid "b216c837-0ec4-4f71-ae37-23bc79aff4da")
+		)
+		(pin "13"
+			(uuid "98e0c875-5e9a-4a33-8c89-e35eeeeb0260")
+		)
+		(instances
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Switching:LM2596S-5")
 		(at 226.06 146.05 0)
 		(unit 1)
@@ -6158,6 +6645,129 @@
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27"
 					(reference "BT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SPRO3Library:VNH7070BASTR")
+		(at 31.75 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4b11559-e823-4368-9f3c-abf0c9a582a1")
+		(property "Reference" "U8"
+			(at 35.052 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VNH7070BASTR"
+			(at 28.448 144.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+			(at 34.036 144.018 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 31.75 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0d8c038c-55c0-4f3a-ad2a-48758d951866")
+		)
+		(pin "1"
+			(uuid "53bb90d7-58b1-4dcc-aaa9-5437faab2621")
+		)
+		(pin "11"
+			(uuid "ad6dafe1-63d3-421d-8d5e-0b58459fccc0")
+		)
+		(pin "13"
+			(uuid "b82a7508-3243-4228-a0ae-cfa032f8a9af")
+		)
+		(pin "4"
+			(uuid "53d1d78f-3eb6-4628-814b-81fd12c17438")
+		)
+		(pin "5"
+			(uuid "51e9e70d-3cbe-4e7e-ae1c-99c5d54480d0")
+		)
+		(pin "8"
+			(uuid "ee76adec-515b-4d36-9fe8-d24ae5690e27")
+		)
+		(pin "10"
+			(uuid "169cdcae-413c-43ff-ae29-2560a559edfc")
+		)
+		(pin "6"
+			(uuid "d52fd011-90e3-45e2-9d96-a70e82e826a7")
+		)
+		(pin "14"
+			(uuid "73334bfb-1676-4481-9d78-ed1510da8ac9")
+		)
+		(pin "16"
+			(uuid "f575a80e-575d-4a6c-a8a5-177c8f906b14")
+		)
+		(pin "15"
+			(uuid "bbf7375f-6988-4875-bd0b-8ab8fbae262d")
+		)
+		(pin "3"
+			(uuid "4369f282-c4e6-4ff7-91ec-c2b741602b6b")
+		)
+		(pin "12"
+			(uuid "027b685d-2644-43a7-898b-1a6241a268b7")
+		)
+		(pin "7"
+			(uuid "25cd6424-182f-41fe-a7d0-8a67580729b9")
+		)
+		(pin "9"
+			(uuid "0fc9f6b9-29ff-41d7-a9d5-cad92fdb26f7")
+		)
+		(instances
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27"
+					(reference "U8")
 					(unit 1)
 				)
 			)
