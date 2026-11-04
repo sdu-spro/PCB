@@ -1223,7 +1223,7 @@
 		)
 		(uuid "3f5fd69e-40cf-4046-b9b1-31f3d6a1e29d")
 	)
-	(text "VCC"
+	(text "5V"
 		(exclude_from_sim no)
 		(at 115.57 43.434 0)
 		(effects
@@ -1891,7 +1891,7 @@
 		)
 		(uuid "fc271aca-bde7-427d-b4d7-9b2fdd44bc04")
 	)
-	(label "SCL1"
+	(label "SCL"
 		(at 130.81 91.44 270)
 		(effects
 			(font
@@ -1931,17 +1931,7 @@
 		)
 		(uuid "548752f8-27a7-40ea-b000-8b40c8ab8fa6")
 	)
-	(label "3V01"
-		(at 199.39 36.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "58ea2b6f-88a1-4a92-b34f-dceee87ce46c")
-	)
-	(label "VCC"
+	(label "5V"
 		(at 128.27 41.91 180)
 		(effects
 			(font
@@ -1981,7 +1971,7 @@
 		)
 		(uuid "8a151d66-fbed-4b70-a42a-c21e5b826d5d")
 	)
-	(label "SDA1"
+	(label "SDA"
 		(at 133.35 91.44 270)
 		(effects
 			(font
@@ -1991,17 +1981,7 @@
 		)
 		(uuid "8e02ca42-3b37-4a8d-9524-c1db04d7d9e2")
 	)
-	(label "A1_1"
-		(at 158.75 91.44 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8edc6814-d806-4efb-9b66-64b0d056dff2")
-	)
-	(label "VCC"
+	(label "5V"
 		(at 125.73 81.28 180)
 		(effects
 			(font
@@ -2020,26 +2000,6 @@
 			(justify left bottom)
 		)
 		(uuid "9892b436-321a-4309-8a5e-99712e125dae")
-	)
-	(label "A2_1"
-		(at 156.21 91.44 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c29a6b3c-41ec-4322-a304-ba9d447e11f9")
-	)
-	(label "A0_1"
-		(at 161.29 91.44 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cf72e94a-9ff5-43de-aad7-82af6a0a8d3f")
 	)
 	(symbol
 		(lib_id "Connector_Generic_MountingPin:Conn_01x06_MountingPin")

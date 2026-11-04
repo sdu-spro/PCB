@@ -861,7 +861,7 @@
 		)
 		(uuid "0125386e-2a2e-40bc-8d28-7bdbbdbcdc4c")
 	)
-	(text "VCC"
+	(text "5V"
 		(exclude_from_sim no)
 		(at 41.148 35.56 0)
 		(effects
@@ -1499,7 +1499,7 @@
 		)
 		(uuid "fd85ac2f-923d-4d6f-9e08-3df5269c46e8")
 	)
-	(label "SCL2"
+	(label "SCL"
 		(at 54.61 91.44 270)
 		(effects
 			(font
@@ -1519,7 +1519,7 @@
 		)
 		(uuid "198323ef-f281-4d67-8fd4-7aca0df0259f")
 	)
-	(label "SDA2"
+	(label "SDA"
 		(at 57.15 91.44 270)
 		(effects
 			(font
@@ -1549,27 +1549,7 @@
 		)
 		(uuid "3ffea804-7963-4a20-af28-4b0cce9bae1f")
 	)
-	(label "A2_2"
-		(at 80.01 91.44 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "573fce10-763d-46c5-aec2-07a5b1aed63b")
-	)
-	(label "A1_2"
-		(at 82.55 91.44 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "84535d87-37e5-4811-9755-64e8cfb3b400")
-	)
-	(label "VCC"
+	(label "5V"
 		(at 52.07 34.29 180)
 		(effects
 			(font
@@ -1579,7 +1559,7 @@
 		)
 		(uuid "be2224cd-1b9d-4134-8701-c90e8a4bfcef")
 	)
-	(label "A0_2"
+	(label "VCC"
 		(at 85.09 91.44 270)
 		(effects
 			(font
@@ -1587,9 +1567,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "d6607539-e123-4671-acd0-1498c8f45629")
+		(uuid "f96db318-7d8c-4e5b-82e2-4518660aebef")
 	)
-	(label "VCC"
+	(label "5V"
 		(at 49.53 81.28 180)
 		(effects
 			(font
