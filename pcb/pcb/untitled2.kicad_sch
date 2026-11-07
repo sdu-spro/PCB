@@ -1019,6 +1019,70 @@
 		(color 0 0 0 0)
 		(uuid "fcbfbd96-ea95-4d04-94a2-c13329bba730")
 	)
+	(no_connect
+		(at 52.07 46.99)
+		(uuid "06fe0548-9755-4dff-b352-59a702e15134")
+	)
+	(no_connect
+		(at 111.76 52.07)
+		(uuid "083072ff-5eed-496c-980f-ddeb0f850319")
+	)
+	(no_connect
+		(at 87.63 71.12)
+		(uuid "1186ddd9-ee1d-4301-8ba6-e804d68a95ff")
+	)
+	(no_connect
+		(at 93.98 46.99)
+		(uuid "1c0c5683-e5e4-4aa0-91db-dee13004a4a3")
+	)
+	(no_connect
+		(at 64.77 46.99)
+		(uuid "432be0de-28ed-4b34-a14e-d98e2dfff7a7")
+	)
+	(no_connect
+		(at 57.15 52.07)
+		(uuid "4a10f8ec-27de-4df4-b7ce-3ffe36e08e57")
+	)
+	(no_connect
+		(at 69.85 52.07)
+		(uuid "4bfd738b-8c09-44be-9116-0607d4ddf62d")
+	)
+	(no_connect
+		(at 120.65 46.99)
+		(uuid "55232ef4-3936-401b-8fef-cafae8a5c866")
+	)
+	(no_connect
+		(at 92.71 71.12)
+		(uuid "68a55763-c207-4916-8f83-17f1f7f7d445")
+	)
+	(no_connect
+		(at 90.17 71.12)
+		(uuid "a39b5108-862f-42dc-bfb5-615364b7b5f5")
+	)
+	(no_connect
+		(at 125.73 52.07)
+		(uuid "ac14dad1-7eee-4347-9d1e-adbb1b3bede7")
+	)
+	(no_connect
+		(at 99.06 52.07)
+		(uuid "bbabf17c-b9c1-4e9b-a639-2d0e3609cbfd")
+	)
+	(no_connect
+		(at 83.82 52.07)
+		(uuid "c1a2ac37-9e4d-4e8f-bee5-727882583f23")
+	)
+	(no_connect
+		(at 106.68 46.99)
+		(uuid "c993ec42-f4db-42ae-ac56-75a10daf4252")
+	)
+	(no_connect
+		(at 85.09 71.12)
+		(uuid "da61fd37-9eaf-406a-b088-6b7e77353c74")
+	)
+	(no_connect
+		(at 78.74 46.99)
+		(uuid "e24588d2-9ef9-4652-b2b9-dfc20ddf5199")
+	)
 	(wire
 		(pts
 			(xy 120.65 44.45) (xy 134.62 44.45)
@@ -1848,7 +1912,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
 			(at 125.73 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -1944,7 +2008,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
 			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -2186,7 +2250,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
 			(at 99.06 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -2282,7 +2346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
 			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -2378,7 +2442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
 			(at 69.85 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -2474,7 +2538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
 			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)

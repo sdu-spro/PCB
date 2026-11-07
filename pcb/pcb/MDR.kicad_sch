@@ -831,12 +831,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Simulation_SPICE:NMOS"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Transistor_FET:Q_NMOS_GDS"
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -844,7 +842,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 5.08 1.27 0)
+				(at 5.08 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -854,8 +852,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "NMOS"
-				(at 5.08 -1.27 0)
+			(property "Value" "Q_NMOS_GDS"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -876,18 +874,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "N-MOSFET transistor, drain/source/gate"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -898,40 +885,7 @@
 					)
 				)
 			)
-			(property "Sim.Device" "NMOS"
-				(at 0 -17.145 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Type" "VDMOS"
-				(at 0 -19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=D 2=G 3=S"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET simulation"
+			(property "Description" "N-MOSFET transistor, gate/drain/source"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -942,7 +896,18 @@
 					)
 				)
 			)
-			(symbol "NMOS_0_1"
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GDS_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -1086,7 +1051,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+						(xy 2.921 0.381) (xy 3.683 0.381)
 					)
 					(stroke
 						(width 0)
@@ -1109,11 +1074,11 @@
 					)
 				)
 			)
-			(symbol "NMOS_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
+			(symbol "Q_NMOS_GDS_1_1"
+				(pin input line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "D"
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1128,10 +1093,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 0 0)
+				(pin passive line
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "G"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1535,10 +1500,22 @@
 		)
 	)
 	(junction
+		(at 104.14 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00bbb488-ecfe-4636-93fb-6bc54f0cd122")
+	)
+	(junction
 		(at 52.07 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03a51a89-c677-4211-9d99-9950733489f4")
+	)
+	(junction
+		(at 106.68 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "177a0571-1fee-456f-9bb8-ef5779984b4a")
 	)
 	(junction
 		(at 163.83 106.68)
@@ -1571,6 +1548,12 @@
 		(uuid "ab16387f-61a3-4291-98f2-8c935beff482")
 	)
 	(junction
+		(at 81.28 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac0f613d-c6ed-41a7-adcc-96e64409e70d")
+	)
+	(junction
 		(at 163.83 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1589,10 +1572,22 @@
 		(uuid "c953a876-6f7e-437c-b469-ffcf73a7f32f")
 	)
 	(junction
+		(at 104.14 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5cf4504-3299-483d-9aed-fbc7835754df")
+	)
+	(junction
 		(at 163.83 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "efb3af3e-b370-4334-86cb-2df4ad32a536")
+	)
+	(junction
+		(at 104.14 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f299b9ec-1d6f-41ed-b2af-291c06d2d352")
 	)
 	(junction
 		(at 46.99 109.22)
@@ -1602,13 +1597,23 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 99.06) (xy 151.13 99.06)
+			(xy 104.14 99.06) (xy 106.68 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "031ec6cb-0a8d-4718-b7cc-cc41e8c17cf0")
+	)
+	(wire
+		(pts
+			(xy 104.14 99.06) (xy 104.14 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05f444a5-0677-4276-a406-5220b26793c1")
 	)
 	(wire
 		(pts
@@ -1622,7 +1627,37 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 106.68) (xy 82.55 106.68)
+			(xy 82.55 111.76) (xy 82.55 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d6ebaaa-ba33-4d46-b455-f8187ec85a75")
+	)
+	(wire
+		(pts
+			(xy 82.55 99.06) (xy 80.01 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fdb39d9-025d-4d24-bbfc-34fae5534b64")
+	)
+	(wire
+		(pts
+			(xy 105.41 93.98) (xy 105.41 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1097a1e2-078b-4584-9c2d-c13ce4143249")
+	)
+	(wire
+		(pts
+			(xy 80.01 106.68) (xy 81.28 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1662,6 +1697,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 106.68) (xy 104.14 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dfee94c-a80d-4995-a307-73641ebe8de1")
+	)
+	(wire
+		(pts
 			(xy 189.23 113.03) (xy 163.83 113.03)
 		)
 		(stroke
@@ -1669,6 +1714,16 @@
 			(type default)
 		)
 		(uuid "32ec2d57-c9d7-44f2-9f95-d6f3b2c02bda")
+	)
+	(wire
+		(pts
+			(xy 105.41 115.57) (xy 105.41 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39522e25-efea-4b4b-bb3f-c1f0ecc17cc4")
 	)
 	(wire
 		(pts
@@ -1703,6 +1758,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 99.06) (xy 151.13 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48ff68ee-a3f4-482c-8d2a-34d72613bc07")
+	)
+	(wire
+		(pts
 			(xy 52.07 101.6) (xy 82.55 101.6)
 		)
 		(stroke
@@ -1720,6 +1785,16 @@
 			(type default)
 		)
 		(uuid "52269204-0ba8-45dd-b5c1-0e43d9d31396")
+	)
+	(wire
+		(pts
+			(xy 104.14 86.36) (xy 104.14 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "522f4fa6-2243-439d-9925-1a8b3d5959b6")
 	)
 	(wire
 		(pts
@@ -1743,6 +1818,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 111.76) (xy 82.55 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "587d1e55-b8d4-4adf-860c-366ac0da2f35")
+	)
+	(wire
+		(pts
 			(xy 163.83 106.68) (xy 163.83 113.03)
 		)
 		(stroke
@@ -1750,6 +1835,26 @@
 			(type default)
 		)
 		(uuid "5c4f3d9f-5e5f-4c17-9a85-70d9f0a25c3a")
+	)
+	(wire
+		(pts
+			(xy 106.68 83.82) (xy 106.68 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6014e689-1229-4b6e-8583-e9374348ba34")
+	)
+	(wire
+		(pts
+			(xy 82.55 91.44) (xy 82.55 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66a3d21f-07d0-4ad3-8e40-06dc8a8d99a5")
 	)
 	(wire
 		(pts
@@ -1763,6 +1868,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 83.82) (xy 106.68 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "794e8dee-7255-4cad-870d-4032ca9dd37e")
+	)
+	(wire
+		(pts
 			(xy 167.64 80.01) (xy 167.64 106.68)
 		)
 		(stroke
@@ -1773,6 +1888,26 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 85.09) (xy 81.28 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "866b77a1-66a6-4fcb-8341-da0c2582bbeb")
+	)
+	(wire
+		(pts
+			(xy 81.28 115.57) (xy 105.41 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e9d2266-5a1c-436b-8efb-168fc9409540")
+	)
+	(wire
+		(pts
 			(xy 46.99 109.22) (xy 46.99 113.03)
 		)
 		(stroke
@@ -1780,6 +1915,16 @@
 			(type default)
 		)
 		(uuid "92858225-cfed-41e4-baf0-4775d210299e")
+	)
+	(wire
+		(pts
+			(xy 81.28 85.09) (xy 81.28 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "945e5b0f-71ca-49a1-9ab9-c916a7deec3b")
 	)
 	(wire
 		(pts
@@ -1833,6 +1978,26 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 93.98) (xy 82.55 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac5c2c9f-7507-485e-b99e-3427d7f245aa")
+	)
+	(wire
+		(pts
+			(xy 82.55 86.36) (xy 104.14 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeba9f82-27ea-4f1f-99d3-c2c0a6f9bda3")
+	)
+	(wire
+		(pts
 			(xy 127 80.01) (xy 167.64 80.01)
 		)
 		(stroke
@@ -1860,6 +2025,16 @@
 			(type default)
 		)
 		(uuid "c9debc9f-82ec-4166-af7e-5f014fbe0fde")
+	)
+	(wire
+		(pts
+			(xy 104.14 109.22) (xy 104.14 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbb7ae2a-8c34-4e07-98c5-d0466ae006cc")
 	)
 	(wire
 		(pts
@@ -1894,6 +2069,26 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 106.68) (xy 81.28 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db28501d-1397-4fd7-a5a5-dbb3571dd446")
+	)
+	(wire
+		(pts
+			(xy 104.14 93.98) (xy 105.41 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddc71368-acc1-4176-a365-3fd418704be3")
+	)
+	(wire
+		(pts
 			(xy 151.13 99.06) (xy 163.83 99.06)
 		)
 		(stroke
@@ -1914,6 +2109,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 99.06) (xy 80.01 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e335a82c-317b-4ef0-9137-ffe0d1655355")
+	)
+	(wire
+		(pts
 			(xy 50.8 101.6) (xy 52.07 101.6)
 		)
 		(stroke
@@ -1921,6 +2126,16 @@
 			(type default)
 		)
 		(uuid "f5861621-5a82-4b81-b634-e7ab8a776d66")
+	)
+	(wire
+		(pts
+			(xy 81.28 106.68) (xy 82.55 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9572809-baf5-4986-bd2e-4c00ee47fa59")
 	)
 	(wire
 		(pts
@@ -2066,7 +2281,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 50.292 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -2115,7 +2330,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
+		(lib_id "Transistor_FET:Q_NMOS_GDS")
 		(at 129.54 85.09 0)
 		(mirror y)
 		(unit 1)
@@ -2148,7 +2363,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 124.46 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2160,7 +2375,7 @@
 			)
 		)
 		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 129.54 97.79 0)
+			(at 129.54 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2170,7 +2385,7 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
+		(property "Description" "N-MOSFET transistor, gate/drain/source"
 			(at 129.54 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2266,7 +2481,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 138.43 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2348,7 +2563,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 147.0152 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2427,7 +2642,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 74.93 94.742 90)
 			(hide yes)
 			(show_name no)
@@ -2630,7 +2845,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 107.95 102.362 90)
 			(hide yes)
 			(show_name no)
@@ -2709,7 +2924,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 74.93 102.362 90)
 			(hide yes)
 			(show_name no)
@@ -2788,7 +3003,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 107.95 94.742 90)
 			(hide yes)
 			(show_name no)
@@ -2870,7 +3085,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 164.7952 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2950,7 +3165,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 151.13 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3052,7 +3267,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 46.99 103.378 90)
 			(hide yes)
 			(show_name no)
@@ -3131,7 +3346,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 160.02 83.312 90)
 			(hide yes)
 			(show_name no)
@@ -3213,7 +3428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
 			(at 152.0952 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3295,7 +3510,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 42.8752 101.6 0)
 			(hide yes)
 			(show_name no)

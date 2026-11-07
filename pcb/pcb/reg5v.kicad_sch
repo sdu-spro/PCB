@@ -481,18 +481,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "232c15f0-9df7-439a-87c3-8dc8ac217856")
+			(uuid "c88ab911-9846-4c85-a10a-99b4ee7c84ca")
 		)
 		(pin "3"
-			(uuid "e341474f-fbdc-4a8e-b522-a427bc32c5d0")
+			(uuid "7c5927d9-c10a-447d-ad39-4e478c405943")
 		)
 		(pin "2"
-			(uuid "8841d972-0751-4725-afe2-7290090ca4f5")
+			(uuid "e0493929-40e2-4af8-82a4-46b4f579cbba")
 		)
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/be7bb240-5647-45eb-a8d3-4ad335fcd6b8"
 					(reference "U1")
+					(unit 1)
+				)
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/d0ae92ed-f960-4100-bf31-3acfbd2cd76c"
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -532,7 +536,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 85.09 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -566,15 +570,19 @@
 			)
 		)
 		(pin "2"
-			(uuid "ece49a35-71d7-41d7-9d81-4316e4ea38cd")
+			(uuid "2e167344-9271-489d-b41b-135f5a1d5f6c")
 		)
 		(pin "1"
-			(uuid "412dbe1c-f1d0-464e-9c56-672ba1df0187")
+			(uuid "8c318097-0223-4264-9886-67b3128388eb")
 		)
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/be7bb240-5647-45eb-a8d3-4ad335fcd6b8"
 					(reference "C8")
+					(unit 1)
+				)
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/d0ae92ed-f960-4100-bf31-3acfbd2cd76c"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -613,7 +621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 69.85 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -647,15 +655,19 @@
 			)
 		)
 		(pin "2"
-			(uuid "121ac24c-69fc-454b-a659-af930712ab06")
+			(uuid "dcbd514d-50c2-4bdd-b697-1e903713267d")
 		)
 		(pin "1"
-			(uuid "9a7b41fc-b72d-426d-a634-1983033d31e9")
+			(uuid "50e6aa18-70fe-49f0-aabc-bf92ade7ad61")
 		)
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/be7bb240-5647-45eb-a8d3-4ad335fcd6b8"
 					(reference "C7")
+					(unit 1)
+				)
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/d0ae92ed-f960-4100-bf31-3acfbd2cd76c"
+					(reference "C9")
 					(unit 1)
 				)
 			)

@@ -301,204 +301,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Shunt"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at -2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_Shunt"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Shunt resistor with Kelvin connections"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res shunt resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*Shunt*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Shunt_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 1.27 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_Shunt_1_1"
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 2.54 180)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -2.54 180)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Sensor_Energy:INA219AxD"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -743,6 +545,18 @@
 		)
 	)
 	(junction
+		(at 43.18 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0df8cdd3-34d6-4ec2-9457-e56a47d390e1")
+	)
+	(junction
+		(at 43.18 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d1763e2-781f-402d-b76b-382b57388428")
+	)
+	(junction
 		(at 73.66 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -802,17 +616,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 26.67) (xy 63.5 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dd81005-d4c7-42c5-b4d3-495a291e20f1")
-	)
-	(wire
-		(pts
-			(xy 43.18 30.48) (xy 43.18 40.64)
+			(xy 43.18 30.48) (xy 43.18 41.91)
 		)
 		(stroke
 			(width 0)
@@ -820,6 +624,27 @@
 			(color 255 0 0 1)
 		)
 		(uuid "12fe051f-6fa6-4667-aa52-f84b6c05ba3b")
+	)
+	(wire
+		(pts
+			(xy 45.72 48.26) (xy 45.72 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b28e3a1-cdc3-4190-aab3-5a68442e3cdc")
+	)
+	(wire
+		(pts
+			(xy 43.18 49.53) (xy 43.18 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "356f5d91-6e89-46a9-b52f-d59aa03f552c")
 	)
 	(wire
 		(pts
@@ -860,6 +685,16 @@
 			(type default)
 		)
 		(uuid "5c12d7ec-fd76-42da-9f08-990f6cf12914")
+	)
+	(wire
+		(pts
+			(xy 43.18 49.53) (xy 45.72 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a6bc8a6-7bdc-4686-89cc-752a2fbcbbe6")
 	)
 	(wire
 		(pts
@@ -913,6 +748,26 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 26.67) (xy 63.5 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbffc455-5471-4d08-a1c1-b71abfb9b2e2")
+	)
+	(wire
+		(pts
+			(xy 43.18 41.91) (xy 45.72 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0034b36-f671-43f9-8b70-67538c07cd73")
+	)
+	(wire
+		(pts
 			(xy 63.5 26.67) (xy 76.2 26.67)
 		)
 		(stroke
@@ -933,6 +788,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 43.18) (xy 45.72 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3169856-23b7-477d-b5d5-0f864030a2bb")
+	)
+	(wire
+		(pts
 			(xy 73.66 48.26) (xy 73.66 50.8)
 		)
 		(stroke
@@ -950,17 +815,6 @@
 			(type default)
 		)
 		(uuid "ed9a3e30-0cca-45cd-8401-9c25235c660b")
-	)
-	(wire
-		(pts
-			(xy 43.18 59.69) (xy 43.18 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "f2ff2663-a284-45b8-bb26-4850e045c6f1")
 	)
 	(wire
 		(pts
@@ -1172,7 +1026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 83.312 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -1254,7 +1108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 74.422 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -1335,7 +1189,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 53.34 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1414,7 +1268,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 49.53 50.038 90)
 			(hide yes)
 			(show_name no)
@@ -1463,7 +1317,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Shunt")
+		(lib_id "Device:R")
 		(at 43.18 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -1472,31 +1326,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9dbf9754-37ee-4699-ba35-15aa4b6b21ec")
-		(property "Reference" "R7"
-			(at 40.64 44.4499 0)
+		(uuid "9ab924d1-a5b0-4dd4-843d-c287145fedbd")
+		(property "Reference" "R5"
+			(at 39.37 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "0.1"
-			(at 40.64 46.9899 0)
+		(property "Value" "0.01"
+			(at 37.846 46.228 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
 			(at 41.402 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -1518,7 +1371,7 @@
 				)
 			)
 		)
-		(property "Description" "Shunt resistor with Kelvin connections"
+		(property "Description" "Resistor"
 			(at 43.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1529,22 +1382,16 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "9a0d3bd7-b8ad-4a4f-b6c6-13d8a6a942c3")
-		)
-		(pin "3"
-			(uuid "6567f495-6e60-4d4b-93ed-92396b9dfd82")
-		)
 		(pin "1"
-			(uuid "d52da4be-f7c3-4e31-bd60-1a0e5b602a1f")
+			(uuid "61d9d13b-2e70-493e-b216-5e6498420bff")
 		)
 		(pin "2"
-			(uuid "03f6c29b-69de-41c1-a138-e2cb28a1b834")
+			(uuid "8ea86f6a-d96e-44a3-9cab-4003b67ec04e")
 		)
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/ea2a4831-fb40-4f31-b00d-6a21230071db"
-					(reference "R7")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -1581,7 +1428,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 49.53 44.958 90)
 			(hide yes)
 			(show_name no)
