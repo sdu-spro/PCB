@@ -1,0 +1,94 @@
+
+(rules PCB pcb.dsn
+  (snapAngle 
+    fortyfive_degree
+  )
+  (rule
+    (width 300.0)
+    (clearance 250.0)
+    (clearance 150.0 (type smd_to_turn_gap))
+    (clearance 62.6 (type smd))
+    (clearance 250.0 (type Motor,Default))
+    (clearance 300.0 (type Power,Default))
+    (clearance 250.0 (type "board_edge"))
+  )
+  (padstack "Via[0-1]_2000:1000_um"
+    (shape
+      (circle F.Cu 2000.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 2000.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_2000:1000_um" "Via[0-1]_2000:1000_um" default
+  )
+  (via 
+    "Via[0-1]_2000:1000_um-Motor,Default" "Via[0-1]_2000:1000_um" Motor,Default
+  )
+  (via 
+    "Via[0-1]_2000:1000_um-Power,Default" "Via[0-1]_2000:1000_um" Power,Default
+  )
+  (viaRule
+    default "Via[0-1]_2000:1000_um"
+  )
+  (viaRule
+    default "Via[0-1]_2000:1000_um"
+  )
+  (viaRule
+    Motor,Default "Via[0-1]_2000:1000_um-Motor,Default"
+  )
+  (viaRule
+    Power,Default "Via[0-1]_2000:1000_um-Power,Default"
+  )
+  (class default
+    /GND /3.3V /BUS1/INASDA "Net-(U6-VBST)" "Net-(U6-SW)" "/ina219/Vin(12v)" "Net-(J14-Pin_6)" "/OUT_A2"
+    "/Motor Driver (R)/INA1(R)" "Net-(U11-IN_A)" "/Buck/Vin(12v)" "Net-(U10-SEL0)" "/Motor Driver (L)/SEL2(L)" "/Motor Driver (R)/CS1(R)" "Net-(U6-VFB)" "/OUT_B2"
+    "Net-(J14-Pin_5)" "/reg5v_MCU/5v" "Net-(U11-SEL0)" "/Motor Driver (R)/SEL1(R)" "/OUT_B1" /reg5v/5v "/Motor Driver (L)/CS2(L)" "/OUT_A1"
+    "Net-(D6-K)" "Net-(D7-A)" "Net-(U10-CS)" "Net-(D8-K)" "unconnected-(FireBeetle1-RST-Pad1)" "unconnected-(FireBeetle1-3V3-Pad2)" "unconnected-(FireBeetle1-NC-Pad3)" "unconnected-(FireBeetle1-NC-Pad5)"
+    /BUS1/RESET1 /BUS2/RESET2 /BUS2/resettof /BUS1/SCL /BUS1/SDA "unconnected-(FireBeetle1-D9-Pad11)" "unconnected-(FireBeetle1-D2-Pad16)" "unconnected-(FireBeetle1-TX-Pad17)"
+    "unconnected-(FireBeetle1-RX-Pad18)" "/Motor Driver (R)/INB1(R)" "/Motor Driver (R)/PWM1(R)" "/Motor Driver (L)/PWM2(L)" "/Motor Driver (L)/INB2(L)" "/Motor Driver (L)/INA2(L)" "unconnected-(FireBeetle1-D14-Pad29)" "unconnected-(FireBeetle1-D--Pad30)"
+    "unconnected-(FireBeetle1-D+-Pad31)" "Net-(D9-A)" "Net-(U11-IN_B)" "Net-(J13-Pin_6)" "Net-(U2-IN+)" "Net-(U2-IN-)" "Net-(U10-IN_A)" "Net-(U11-CS)"
+    "Net-(U11-PWM)" "Net-(J13-Pin_5)" /BUS1/INASCL "Net-(U10-IN_B)" "Net-(U10-PWM)" "Net-(J1-Pin_3)" "Net-(J1-Pin_4)" "unconnected-(J1-Pin_6-Pad6)"
+    "unconnected-(J1-MountPin-PadMP)_1" "unconnected-(J1-MountPin-PadMP)" "Net-(J5-Pin_3)" "Net-(J5-Pin_4)" "unconnected-(J5-Pin_6-Pad6)" "unconnected-(J5-MountPin-PadMP)_1" "unconnected-(J5-MountPin-PadMP)" "Net-(J2-Pin_4)"
+    "Net-(J2-Pin_3)" "Net-(J3-Pin_4)" "Net-(J3-Pin_3)" "Net-(J4-Pin_4)" "Net-(J4-Pin_3)" "Net-(J6-Pin_4)" "Net-(J6-Pin_3)" "unconnected-(U3-SD6-Pad17)"
+    "unconnected-(U3-SC6-Pad18)" "unconnected-(U3-SD7-Pad19)" "unconnected-(U3-SC7-Pad20)" "Net-(J8-Pin_1)" "Net-(J8-Pin_2)" "unconnected-(J8-Pin_5-Pad5)" "unconnected-(J8-Pin_6-Pad6)" "unconnected-(J8-MountPin-PadMP)"
+    "unconnected-(J8-MountPin-PadMP)_1" "unconnected-(J12-Pin_2-Pad2)" "Net-(J12-Pin_4)" "Net-(J12-Pin_5)" /BUS1/SD01 /BUS1/CSmag "unconnected-(J12-MountPin-PadMP)" "unconnected-(J12-MountPin-PadMP)_1"
+    "unconnected-(J4-Pin_6-Pad6)" "unconnected-(J4-MountPin-PadMP)_1" "unconnected-(J4-MountPin-PadMP)" "unconnected-(J2-Pin_6-Pad6)" "unconnected-(J2-MountPin-PadMP)" "unconnected-(J2-MountPin-PadMP)_1" "Net-(J9-Pin_1)" "Net-(J9-Pin_2)"
+    "unconnected-(J9-Pin_5-Pad5)" "unconnected-(J9-Pin_6-Pad6)" "unconnected-(J9-MountPin-PadMP)_1" "unconnected-(J9-MountPin-PadMP)" "Net-(J11-Pin_1)" "Net-(J11-Pin_2)" "unconnected-(J11-Pin_5-Pad5)" "unconnected-(J11-Pin_6-Pad6)"
+    "unconnected-(J11-MountPin-PadMP)_1" "unconnected-(J11-MountPin-PadMP)" "Net-(J10-Pin_1)" "Net-(J10-Pin_2)" "unconnected-(J10-Pin_5-Pad5)" "unconnected-(J10-Pin_6-Pad6)" "unconnected-(J10-MountPin-PadMP)" "unconnected-(J10-MountPin-PadMP)_1"
+    "unconnected-(J3-Pin_6-Pad6)" "unconnected-(J3-MountPin-PadMP)" "unconnected-(J3-MountPin-PadMP)_1" "Net-(J7-Pin_1)" "Net-(J7-Pin_2)" "unconnected-(U4-SD7-Pad19)" "unconnected-(U4-SC7-Pad20)" "unconnected-(J7-Pin_5-Pad5)"
+    "unconnected-(J7-Pin_6-Pad6)" "unconnected-(J7-MountPin-PadMP)" "unconnected-(J7-MountPin-PadMP)_1" "unconnected-(J6-Pin_6-Pad6)" "unconnected-(J6-MountPin-PadMP)_1" "unconnected-(J6-MountPin-PadMP)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 300.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class Motor,Default
+    "/Motor Driver (L)/M2+(L)" "/Motor Driver (L)/M2-(L)" "/Motor Driver (R)/M1+(R)" "/Motor Driver (R)/M1-(R)"
+    (clearance_class Motor,Default)
+    (via_rule Motor,Default)
+    (rule
+      (width 750.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class Power,Default
+    "Net-(D8-A)" "Net-(D6-A)"
+    (clearance_class Power,Default)
+    (via_rule Power,Default)
+    (rule
+      (width 750.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)

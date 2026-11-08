@@ -65,8 +65,8 @@
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 1.5
+          "thermal_relief_gap": 0.3,
+          "thermal_relief_spoke_width": 1.0
         }
       },
       "diff_pair_dimensions": [
@@ -148,13 +148,13 @@
         "max_error": 0.005,
         "min_clearance": 0.25,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
-        "min_resolved_spokes": 2,
+        "min_resolved_spokes": 1,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
@@ -539,12 +539,23 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.3,
-        "name": "Power",
-        "pcb_color": "rgb(255, 42, 49)",
+        "clearance": 0.25,
+        "name": "Motor",
+        "pcb_color": "rgb(161, 48, 255)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 4.0,
+        "track_width": 0.75,
+        "tuning_profile": "",
+        "via_diameter": 2.0,
+        "via_drill": 1.0
+      },
+      {
+        "clearance": 0.25,
+        "name": "Power",
+        "pcb_color": "rgb(255, 226, 15)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.75,
         "tuning_profile": "",
         "via_diameter": 2.0,
         "via_drill": 1.0
@@ -557,24 +568,24 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Power",
-        "pattern": "*Vin(12v)"
-      },
-      {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "*M1+(R)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "*M1-(R)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "*M2+(L)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "*M2-(L)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*Vin(12V)"
       },
       {
         "netclass": "Power",
@@ -591,7 +602,7 @@
       "idf": "",
       "netlist": "",
       "plot": "",
-      "specctra_dsn": "../../../../../Downloads/pcb.dsn",
+      "specctra_dsn": "../../pcb2.dsn",
       "step": "",
       "vrml": ""
     },
