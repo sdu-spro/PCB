@@ -544,7 +544,7 @@
         "pcb_color": "rgb(161, 48, 255)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.75,
+        "track_width": 1.4,
         "tuning_profile": "",
         "via_diameter": 2.0,
         "via_drill": 1.0
@@ -555,7 +555,7 @@
         "pcb_color": "rgb(255, 226, 15)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.75,
+        "track_width": 2.55,
         "tuning_profile": "",
         "via_diameter": 2.0,
         "via_drill": 1.0
@@ -738,21 +738,13 @@
         "uuid": "4ba8691f-1303-445c-830b-3ae8ae011d27"
       }
     ],
-    "used_designators": "#PWR1-5,C6,C9-10,CIN1,COUT1,L2,R3-5,U5-6",
+    "used_designators": "#FLG1-2,#PWR1-47,BT1,C1-20,CIN1,COUT1,D1-4,FireBeetle1,J1-34,L1-2,Q1-2,R1-33,R46-81,U1-10",
     "variants": []
   },
   "sheets": [
     [
       "4ba8691f-1303-445c-830b-3ae8ae011d27",
       "pcb"
-    ],
-    [
-      "950e327a-3e43-41cb-aca2-d0f20d5b19c8",
-      "BUS1"
-    ],
-    [
-      "1d4e00d6-00f2-417e-b512-a7c7dc5a9652",
-      "BUS2"
     ],
     [
       "7c8ae0dc-ffa7-4635-899d-97e634f9ca3b",
@@ -777,6 +769,10 @@
     [
       "d0ae92ed-f960-4100-bf31-3acfbd2cd76c",
       "reg5v_MCU"
+    ],
+    [
+      "4e05866b-9f09-49cf-a162-89f3996b4def",
+      "BUSSES"
     ]
   ],
   "text_variables": {},

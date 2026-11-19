@@ -975,7 +975,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d448d9b-02c0-4095-857f-d4e284a56719")
-		(property "Reference" "R3"
+		(property "Reference" "R9"
 			(at 116.84 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1039,7 +1039,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/7c8ae0dc-ffa7-4635-899d-97e634f9ca3b"
-					(reference "R3")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -1057,7 +1057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62ab97f7-3ffb-49ef-9946-79ffdc6e2527")
-		(property "Reference" "L2"
+		(property "Reference" "L1"
 			(at 127 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1119,7 +1119,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/7c8ae0dc-ffa7-4635-899d-97e634f9ca3b"
-					(reference "L2")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -1299,7 +1299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8fbc6afe-0591-48bd-9da4-86efe2280c10")
-		(property "Reference" "R4"
+		(property "Reference" "R10"
 			(at 120.65 56.134 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1361,7 +1361,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/7c8ae0dc-ffa7-4635-899d-97e634f9ca3b"
-					(reference "R4")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -1379,7 +1379,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed2c6e66-c4ee-4e6d-9b90-a5ea38432a59")
-		(property "Reference" "U6"
+		(property "Reference" "U3"
 			(at 104.14 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1454,7 +1454,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/7c8ae0dc-ffa7-4635-899d-97e634f9ca3b"
-					(reference "U6")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -1472,7 +1472,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff2ab134-28f4-4d60-8713-4dac650c659b")
-		(property "Reference" "C6"
+		(property "Reference" "C5"
 			(at 118.11 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1534,7 +1534,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/7c8ae0dc-ffa7-4635-899d-97e634f9ca3b"
-					(reference "C6")
+					(reference "C5")
 					(unit 1)
 				)
 			)

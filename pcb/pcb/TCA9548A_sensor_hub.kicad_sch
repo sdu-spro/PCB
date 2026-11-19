@@ -1,0 +1,10613 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "04235630-77d9-4f4f-b832-d650bfa53ff0")
+	(paper "A3")
+	(title_block
+		(title "Sensor hub - dual TCA9548A I2C mux")
+		(date "2026-11-18")
+		(rev "A")
+		(comment 1 "6x SEN0378 ToF, 5x SEN0212 colour, 1x Adafruit 4488 LIS2MDL")
+		(comment 2 "Pinouts: TI TCA9548A (TSSOP-24), DFRobot SEN0378/SEN0212 wikis, Adafruit STEMMA QT")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x06"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x06_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x12"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x12"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x12_1_1"
+				(rectangle
+					(start -1.27 13.97)
+					(end 1.27 -16.51)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 12.827)
+					(end 0 12.573)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 10.287)
+					(end 0 10.033)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -12.573)
+					(end 0 -12.827)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -15.113)
+					(end 0 -15.367)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 12.7 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -15.24 0)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TCA9548A:TCA9548APW"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -10.16 24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TCA9548APW"
+				(at -10.16 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tca9548a.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Low-voltage 8-channel I2C switch with reset"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TCA9548APW_0_1"
+				(rectangle
+					(start -10.16 22.86)
+					(end 10.16 -22.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TCA9548APW_1_1"
+				(pin input line
+					(at -12.7 -5.08 0)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -7.62 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 17.78 180)
+					(length 2.54)
+					(name "SD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 15.24 180)
+					(length 2.54)
+					(name "SC0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 12.7 180)
+					(length 2.54)
+					(name "SD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 10.16 180)
+					(length 2.54)
+					(name "SC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "SD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "SC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "SD3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "SC3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -25.4 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "SD4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "SC4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -7.62 180)
+					(length 2.54)
+					(name "SD5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(name "SC5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(name "SD6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -15.24 180)
+					(length 2.54)
+					(name "SC6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -17.78 180)
+					(length 2.54)
+					(name "SD7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -20.32 180)
+					(length 2.54)
+					(name "SC7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -10.16 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 10.16 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 12.7 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 25.4 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_1_1"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "pwr"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "M2 CH5: spare (STEMMA QT / Qwiic)"
+		(exclude_from_sim no)
+		(at 332.74 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "011e776e-cb9d-4e10-8ae0-92be683840dc")
+	)
+	(text "M2 CH0: SEN0378 ToF #4"
+		(exclude_from_sim no)
+		(at 271.78 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "01e9f67f-6a37-4f72-b782-eec708353612")
+	)
+	(text "M2 CH2: SEN0378 ToF #6"
+		(exclude_from_sim no)
+		(at 271.78 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "03c14c5d-5760-4d2d-99f7-1c779580fd82")
+	)
+	(text "Sheet interface (hierarchical pins) + host-side pull-ups"
+		(exclude_from_sim no)
+		(at 15.24 109.22 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "196ab9b5-13d2-40d3-a197-bbafd48c64b9")
+	)
+	(text "M1 CH3: SEN0212 colour #4 (Gravity PH2.0)"
+		(exclude_from_sim no)
+		(at 149.86 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "476b3b90-b8d2-4c9e-82a1-4da1414c438b")
+	)
+	(text "NOTES\n1. U1 = 0x70, U2 = 0x71. SEN0378 (VL53L3CX) and SEN0212 (TCS34725) are all 0x29, so each has its own channel.\n   FIRMWARE: only one channel open across BOTH muxes - write 0x00 to one mux before selecting on the other.\n2. Select channel n by writing (1 << n) to the mux. Power everything from 3.3 V (all modules accept 3.3-5 V).\n3. No downstream pull-ups: SEN0378/SEN0212 have on-board level shifters and pull-ups, Adafruit 4488 has 10k - confirm with a meter (SDA->VCC, unpowered).\n4. TOF_XSHUT is common to all six ToF (10k pull-up = running). Drive low from the host to hard-reset them all.\n5. TOF1..6_INT = VL53L3CX GPIO1 interrupt (active low) - enable host internal pull-ups, or leave unused and poll.\n6. SEN0212 LED and INT are only on its 2.54 mm pads, not on the Gravity cable: LED floats = always on, INT unused.\n7. Connector pin 1: SEN0212 PH2.0 = SDA,SCL,GND,VCC (per board image - confirm pin 1 on your module);\n   SEN0378 = VCC,GND,SCL,SDA,XSHUT,GPIO1; STEMMA QT = GND,VCC,SDA,SCL.\n8. Host-side pull-ups R1..R4 are on this sheet - if your MCU sheet already has SDA/SCL pull-ups, keep only one set.\n9. +3V3 / GND sheet pins are tied to the global power symbols - wire them to your main 3.3 V rail and GND."
+		(exclude_from_sim no)
+		(at 15.24 262 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51c7bfaa-318a-460b-87b2-ffd7b1080b50")
+	)
+	(text "M1 CH7: SEN0378 ToF #3"
+		(exclude_from_sim no)
+		(at 210.82 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "54f78d1c-429a-4122-87f4-af32de4105c3")
+	)
+	(text "M1 CH5: SEN0378 ToF #1"
+		(exclude_from_sim no)
+		(at 210.82 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "58c2623b-7376-4450-a2f5-2f6b16444e34")
+	)
+	(text "M2 CH6: spare (STEMMA QT / Qwiic)"
+		(exclude_from_sim no)
+		(at 332.74 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "853c8863-da4a-4fbd-98ba-aa3fbfe25405")
+	)
+	(text "M2 CH1: SEN0378 ToF #5"
+		(exclude_from_sim no)
+		(at 271.78 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "89b28889-7709-44a6-9317-086d2ea89510")
+	)
+	(text "M2 CH4: spare (STEMMA QT / Qwiic)"
+		(exclude_from_sim no)
+		(at 332.74 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9053dfc4-1ead-4333-bcb0-6105b9ea9436")
+	)
+	(text "M1 CH0: SEN0212 colour #1 (Gravity PH2.0)"
+		(exclude_from_sim no)
+		(at 149.86 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "981c9138-3805-4a41-82c3-22d20eba33e6")
+	)
+	(text "U1: address 0x70 (A0=GND, A1=A2=GND)"
+		(exclude_from_sim no)
+		(at 78.74 35.56 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "98f45de6-3d3f-4cd6-8c27-e7a8c7448d14")
+	)
+	(text "M1 CH2: SEN0212 colour #3 (Gravity PH2.0)"
+		(exclude_from_sim no)
+		(at 149.86 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fb1ad73-d861-4b38-adb2-7205a670b7af")
+	)
+	(text "M2 CH7: spare (STEMMA QT / Qwiic)"
+		(exclude_from_sim no)
+		(at 332.74 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b311d0b0-d10c-408e-b9de-e9ddc86c2353")
+	)
+	(text "M2 CH3: Adafruit 4488 LIS2MDL (STEMMA QT)"
+		(exclude_from_sim no)
+		(at 271.78 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd2f3c0a-aa63-49a4-83ce-981f1230ba81")
+	)
+	(text "U2: address 0x71 (A0=VCC, A1=A2=GND)"
+		(exclude_from_sim no)
+		(at 78.74 142.24 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3b292dc-efe6-48d6-96cc-df66a85a8fd3")
+	)
+	(text "M1 CH4: SEN0212 colour #5 (Gravity PH2.0)"
+		(exclude_from_sim no)
+		(at 210.82 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7d03ee7-150e-4b4b-9d69-d71cd9411f21")
+	)
+	(text "M1 CH1: SEN0212 colour #2 (Gravity PH2.0)"
+		(exclude_from_sim no)
+		(at 149.86 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8d9d58c-5f33-48a3-a9b7-30052cb68101")
+	)
+	(text "M1 CH6: SEN0378 ToF #2"
+		(exclude_from_sim no)
+		(at 210.82 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f03dd6a4-3f80-4460-8eac-d9c4c3b25069")
+	)
+	(junction
+		(at 83.82 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "305095b1-09b2-4f85-bf2b-f17c5d6e56f2")
+	)
+	(junction
+		(at 83.82 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2000f48-16e1-4e59-9577-9a27262656b3")
+	)
+	(junction
+		(at 83.82 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7995154-cd79-4950-a8f7-56b22024e753")
+	)
+	(wire
+		(pts
+			(xy 162.56 66.04) (xy 177.8 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01fc49dc-cfc0-4574-895a-dafeaaa58428")
+	)
+	(wire
+		(pts
+			(xy 162.56 33.02) (xy 177.8 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "036da35a-9e7e-4b4b-a5ce-07a226fe3188")
+	)
+	(wire
+		(pts
+			(xy 284.48 137.16) (xy 299.72 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "046d2aa6-b4e1-4c3a-9ed6-5e45d6b3ffc0")
+	)
+	(wire
+		(pts
+			(xy 299.72 76.2) (xy 292.1 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05684925-d63c-4695-964c-c394188496a7")
+	)
+	(wire
+		(pts
+			(xy 88.9 81.28) (xy 83.82 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "057d2b7b-f302-49de-b794-2fe15d698e33")
+	)
+	(wire
+		(pts
+			(xy 114.3 200.66) (xy 121.92 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b9d133-bcaa-46fc-8f4c-a53279943862")
+	)
+	(wire
+		(pts
+			(xy 162.56 101.6) (xy 177.8 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07a347ad-3fee-4e25-a06b-ab039441890a")
+	)
+	(wire
+		(pts
+			(xy 299.72 45.72) (xy 292.1 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09b1f0ce-c9bf-4665-900d-aec418322a3a")
+	)
+	(wire
+		(pts
+			(xy 114.3 177.8) (xy 121.92 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09fd5954-d0fa-48c8-afbb-04d37cde5bf8")
+	)
+	(wire
+		(pts
+			(xy 345.44 38.1) (xy 360.68 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ca1bea5-cb54-4644-ab08-3e6c618407f0")
+	)
+	(wire
+		(pts
+			(xy 88.9 193.04) (xy 83.82 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11d01a2a-0263-4f17-8afc-5b4a806fd3fd")
+	)
+	(wire
+		(pts
+			(xy 238.76 111.76) (xy 231.14 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11e618c8-575e-4c19-a7bc-695f095aa0f9")
+	)
+	(wire
+		(pts
+			(xy 114.3 91.44) (xy 121.92 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19def5d5-c283-4262-8ed9-13ae0251a388")
+	)
+	(wire
+		(pts
+			(xy 223.52 139.7) (xy 238.76 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a4864e9-24a4-46dc-bc73-7ad85cb41baf")
+	)
+	(wire
+		(pts
+			(xy 30.48 129.54) (xy 55.88 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1af601e0-3820-4597-8d54-81cb290a1a19")
+	)
+	(wire
+		(pts
+			(xy 162.56 132.08) (xy 177.8 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cf98607-cc72-4557-a8e3-43ee8053b624")
+	)
+	(wire
+		(pts
+			(xy 114.3 63.5) (xy 121.92 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "211f83cc-c37a-44ab-b178-2b989bc69445")
+	)
+	(wire
+		(pts
+			(xy 114.3 78.74) (xy 121.92 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "232d57e3-e1d4-49bf-9cbf-c76f9ff3ffa4")
+	)
+	(wire
+		(pts
+			(xy 223.52 137.16) (xy 238.76 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26a226d2-a355-4e19-a77c-7a66f0ae057b")
+	)
+	(wire
+		(pts
+			(xy 345.44 73.66) (xy 360.68 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29c1259a-4562-4b42-83ca-834e7b9366db")
+	)
+	(wire
+		(pts
+			(xy 30.48 142.24) (xy 40.64 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29d608c6-23ff-47bd-8533-1c6211779f03")
+	)
+	(wire
+		(pts
+			(xy 35.56 154.94) (xy 35.56 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ddd35fd-2cea-46d0-ae2a-1f1aac76106a")
+	)
+	(wire
+		(pts
+			(xy 83.82 190.5) (xy 83.82 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2df15f4f-ada7-47e8-b9e7-d775a4fc7f3b")
+	)
+	(wire
+		(pts
+			(xy 114.3 96.52) (xy 121.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2df5c393-e1f0-4506-8603-3e5b4179c284")
+	)
+	(wire
+		(pts
+			(xy 299.72 109.22) (xy 292.1 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "346ab4ef-2aad-49f1-b07a-d471bf2bf267")
+	)
+	(wire
+		(pts
+			(xy 78.74 137.16) (xy 78.74 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "351b8146-0339-4a0f-97a7-ab57bc3bde84")
+	)
+	(wire
+		(pts
+			(xy 114.3 60.96) (xy 121.92 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "392af5a0-18e1-49f6-b856-4228d52461d3")
+	)
+	(wire
+		(pts
+			(xy 284.48 40.64) (xy 299.72 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bc6f56c-44cc-4704-a799-cf6ef968e1e3")
+	)
+	(wire
+		(pts
+			(xy 88.9 66.04) (xy 81.28 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "406f821e-417a-46a7-a23a-ebfc403f7581")
+	)
+	(wire
+		(pts
+			(xy 284.48 71.12) (xy 299.72 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409d8676-bbdb-4232-ad68-01b3dd470fb4")
+	)
+	(wire
+		(pts
+			(xy 88.9 83.82) (xy 83.82 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43279bb2-cf21-4e02-8eed-d269b80c2378")
+	)
+	(wire
+		(pts
+			(xy 162.56 68.58) (xy 177.8 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4429caaf-465c-421d-8bba-f2e380fa0580")
+	)
+	(wire
+		(pts
+			(xy 238.76 78.74) (xy 231.14 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46b76e1f-3f93-451d-b433-f45d1b651325")
+	)
+	(wire
+		(pts
+			(xy 114.3 81.28) (xy 121.92 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47f444cb-65f7-4f12-9134-42bccf3e245a")
+	)
+	(wire
+		(pts
+			(xy 299.72 43.18) (xy 292.1 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48e8d5d7-19be-4d9f-86a9-772d320edc32")
+	)
+	(wire
+		(pts
+			(xy 88.9 63.5) (xy 81.28 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd3b46d-7180-4713-800f-552ca7f39692")
+	)
+	(wire
+		(pts
+			(xy 88.9 172.72) (xy 81.28 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f800520-35fc-41c4-a472-95b8159c013c")
+	)
+	(wire
+		(pts
+			(xy 238.76 109.22) (xy 231.14 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51083771-e1f4-4c7f-bbf0-96ab4dede4c2")
+	)
+	(wire
+		(pts
+			(xy 101.6 50.8) (xy 101.6 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e8771ff-a200-4032-a491-c1b96a0be65a")
+	)
+	(wire
+		(pts
+			(xy 30.48 149.86) (xy 40.64 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66a8846e-dba7-4cbd-8273-ca9b6add5309")
+	)
+	(wire
+		(pts
+			(xy 114.3 83.82) (xy 121.92 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66cc3a8c-7d1e-4bfe-9d83-591b42fe9577")
+	)
+	(wire
+		(pts
+			(xy 162.56 134.62) (xy 177.8 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ebb3595-7b1d-44a7-b928-3012b56867a5")
+	)
+	(wire
+		(pts
+			(xy 83.82 193.04) (xy 83.82 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eef3270-87d8-44c3-afc6-9252cfb64beb")
+	)
+	(wire
+		(pts
+			(xy 114.3 165.1) (xy 121.92 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70e49636-f750-44ac-bc83-1ea221c4bff8")
+	)
+	(wire
+		(pts
+			(xy 30.48 152.4) (xy 40.64 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7255e2d6-e729-4076-a621-e19c7bb774b0")
+	)
+	(wire
+		(pts
+			(xy 114.3 66.04) (xy 121.92 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73307d4e-3a77-4f05-ac3d-beb7961daf87")
+	)
+	(wire
+		(pts
+			(xy 299.72 111.76) (xy 292.1 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "735cfa32-a94b-4f45-b230-754b621d9efe")
+	)
+	(wire
+		(pts
+			(xy 284.48 139.7) (xy 299.72 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7891658c-5fe8-4fa0-be4d-1ee4b3f83fb4")
+	)
+	(wire
+		(pts
+			(xy 284.48 106.68) (xy 299.72 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79827e45-9c77-4ead-be15-ee701553b849")
+	)
+	(wire
+		(pts
+			(xy 223.52 106.68) (xy 238.76 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79cd7a51-cc65-4476-8d58-c93e54dd8e14")
+	)
+	(wire
+		(pts
+			(xy 223.52 33.02) (xy 238.76 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a0fdb57-ab25-4bba-980b-5052c8cc5e20")
+	)
+	(wire
+		(pts
+			(xy 83.82 86.36) (xy 83.82 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "816c5054-9774-40db-a102-e79a1b19cf06")
+	)
+	(wire
+		(pts
+			(xy 223.52 35.56) (xy 238.76 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81f35d3f-63c4-47c5-ade0-c4d38024cea4")
+	)
+	(wire
+		(pts
+			(xy 114.3 68.58) (xy 121.92 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82bcbf0c-cbb8-456c-8090-02714d69e268")
+	)
+	(wire
+		(pts
+			(xy 101.6 147.32) (xy 119.38 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85a1f3ab-9f1f-4523-b0c9-469810c5ff17")
+	)
+	(wire
+		(pts
+			(xy 114.3 170.18) (xy 121.92 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87925dd3-0834-4f30-8356-87066145dc99")
+	)
+	(wire
+		(pts
+			(xy 114.3 167.64) (xy 121.92 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87d7f087-9873-4e05-862f-1d49d69ab235")
+	)
+	(wire
+		(pts
+			(xy 114.3 182.88) (xy 121.92 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89390665-003e-48d6-8125-e47a5ef0876f")
+	)
+	(wire
+		(pts
+			(xy 88.9 71.12) (xy 81.28 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a7911d4-376c-4346-a6b8-623b27b8388d")
+	)
+	(wire
+		(pts
+			(xy 63.5 132.08) (xy 63.5 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b9f95a7-b8c7-4fab-babc-9b7cc12d6551")
+	)
+	(wire
+		(pts
+			(xy 30.48 144.78) (xy 40.64 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b3ded31-02b5-4e37-bd0b-f779c5cc5a00")
+	)
+	(wire
+		(pts
+			(xy 30.48 134.62) (xy 71.12 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d05cc6a-856c-4391-87b0-d4fcec40a341")
+	)
+	(wire
+		(pts
+			(xy 238.76 144.78) (xy 231.14 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9df11690-e781-47be-9ae8-050499d4fd16")
+	)
+	(wire
+		(pts
+			(xy 238.76 76.2) (xy 231.14 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ebbea67-2a0a-4093-a9b5-612399d74a9f")
+	)
+	(wire
+		(pts
+			(xy 345.44 71.12) (xy 360.68 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fa8008e-cba5-4a03-8c7a-0ff3b07ceade")
+	)
+	(wire
+		(pts
+			(xy 345.44 40.64) (xy 360.68 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fbbccd8-dd59-456e-8bb2-0e30df92bfd4")
+	)
+	(wire
+		(pts
+			(xy 30.48 139.7) (xy 40.64 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a40f4372-de85-471b-ad97-476c20214639")
+	)
+	(wire
+		(pts
+			(xy 223.52 71.12) (xy 238.76 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a54a082f-45b3-4d57-a761-0837c62ecd66")
+	)
+	(wire
+		(pts
+			(xy 114.3 172.72) (xy 121.92 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5ab449d-4c65-47d9-874b-8d0c0cdd8b88")
+	)
+	(wire
+		(pts
+			(xy 114.3 58.42) (xy 121.92 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5c793db-c8c1-4e6f-aa02-a598f02e3cc0")
+	)
+	(wire
+		(pts
+			(xy 30.48 154.94) (xy 35.56 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a62ef655-0d2c-41b7-9d0d-5a15b1c3db6f")
+	)
+	(wire
+		(pts
+			(xy 114.3 86.36) (xy 121.92 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c2c011-ab20-4f29-8ee9-c72984c41827")
+	)
+	(wire
+		(pts
+			(xy 114.3 198.12) (xy 121.92 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa7ef359-35e2-4653-8edb-d506776cf047")
+	)
+	(wire
+		(pts
+			(xy 162.56 99.06) (xy 177.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aab875d3-be88-4240-90fc-03a1b0107ca3")
+	)
+	(wire
+		(pts
+			(xy 345.44 139.7) (xy 360.68 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b03e51af-ce40-4a46-a1bd-e55dd9f2cfb4")
+	)
+	(wire
+		(pts
+			(xy 114.3 187.96) (xy 121.92 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b050c41f-b9b6-4ee0-9463-1e9a30fd15cc")
+	)
+	(wire
+		(pts
+			(xy 284.48 104.14) (xy 299.72 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1a82c7e-95b9-4b1d-9494-e12c9c9a91ff")
+	)
+	(wire
+		(pts
+			(xy 114.3 180.34) (xy 121.92 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6c44868-fdc5-4bac-8f84-c20ed3c5a68c")
+	)
+	(wire
+		(pts
+			(xy 83.82 83.82) (xy 83.82 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b73e9bb5-8734-4864-a613-e217a80c3bd0")
+	)
+	(wire
+		(pts
+			(xy 162.56 35.56) (xy 177.8 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b87ca8ae-f308-4aad-bf18-f6df5b6eee07")
+	)
+	(wire
+		(pts
+			(xy 114.3 193.04) (xy 121.92 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc05b1e4-717f-471b-b38c-e62247addf26")
+	)
+	(wire
+		(pts
+			(xy 238.76 142.24) (xy 231.14 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd370ba0-458d-49f1-ac5c-e229c31997ae")
+	)
+	(wire
+		(pts
+			(xy 88.9 86.36) (xy 83.82 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf05d65a-5be8-4de8-b1ad-641a249d4217")
+	)
+	(wire
+		(pts
+			(xy 284.48 73.66) (xy 299.72 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf0f6561-4d8e-4b0c-b8cc-c0021573f905")
+	)
+	(wire
+		(pts
+			(xy 101.6 157.48) (xy 101.6 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43208b4-11f4-4367-b729-4e79044c737b")
+	)
+	(wire
+		(pts
+			(xy 114.3 185.42) (xy 121.92 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49fc913-311d-47da-89c7-55b563849477")
+	)
+	(wire
+		(pts
+			(xy 88.9 177.8) (xy 81.28 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5177eec-6872-4996-b04f-2624479520ff")
+	)
+	(wire
+		(pts
+			(xy 114.3 175.26) (xy 121.92 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb03809a-d2be-43f9-84ef-8ed2abd6b170")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.66) (xy 121.92 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb3af2d8-0a51-4737-b16c-f31d8341356b")
+	)
+	(wire
+		(pts
+			(xy 88.9 170.18) (xy 81.28 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccfb1359-ac6e-430c-8844-c46b7a33fda3")
+	)
+	(wire
+		(pts
+			(xy 30.48 147.32) (xy 40.64 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1c4cd5b-13f5-46b7-b367-f612386e77fe")
+	)
+	(wire
+		(pts
+			(xy 30.48 132.08) (xy 63.5 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f300f3-f7a8-4445-870c-e0649479226e")
+	)
+	(wire
+		(pts
+			(xy 223.52 104.14) (xy 238.76 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4c39d60-24e9-453f-890f-bd095146d1a0")
+	)
+	(wire
+		(pts
+			(xy 83.82 81.28) (xy 83.82 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d80f8207-3ccf-4f43-89e0-8ffce2466017")
+	)
+	(wire
+		(pts
+			(xy 55.88 129.54) (xy 55.88 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc76f279-3dc9-4db2-b367-7309f83d882b")
+	)
+	(wire
+		(pts
+			(xy 88.9 187.96) (xy 83.82 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de2ee580-d6e4-49a1-a52f-abc6af92ba3e")
+	)
+	(wire
+		(pts
+			(xy 345.44 106.68) (xy 360.68 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfc51726-d852-47be-b156-fe3ff56b1d16")
+	)
+	(wire
+		(pts
+			(xy 223.52 73.66) (xy 238.76 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e155db69-4c63-41d6-9dfe-d6cb43dadb75")
+	)
+	(wire
+		(pts
+			(xy 114.3 71.12) (xy 121.92 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e615b486-aab6-429e-83fb-220105a0b30f")
+	)
+	(wire
+		(pts
+			(xy 71.12 134.62) (xy 71.12 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e717fcbf-e9e3-47d4-a811-5c8de9a9f1a7")
+	)
+	(wire
+		(pts
+			(xy 114.3 190.5) (xy 121.92 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e816edbb-2a25-4be4-9757-383a637a3d45")
+	)
+	(wire
+		(pts
+			(xy 114.3 203.2) (xy 121.92 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eab5ca01-9ad6-470e-8c9d-abb213b941b9")
+	)
+	(wire
+		(pts
+			(xy 114.3 88.9) (xy 121.92 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebf90e48-7f7a-4fae-ac4e-3308e733441b")
+	)
+	(wire
+		(pts
+			(xy 299.72 78.74) (xy 292.1 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed011726-fad4-45fb-a424-e603d6be4487")
+	)
+	(wire
+		(pts
+			(xy 30.48 137.16) (xy 78.74 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edeff08c-c4ed-47f9-804d-8c737588a17e")
+	)
+	(wire
+		(pts
+			(xy 30.48 127) (xy 35.56 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef9b4338-2e4e-4eb4-bbed-e48c82672b97")
+	)
+	(wire
+		(pts
+			(xy 345.44 104.14) (xy 360.68 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efd51eab-c6a0-46d4-a5d2-f87802c3a58a")
+	)
+	(wire
+		(pts
+			(xy 345.44 137.16) (xy 360.68 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f108e488-7ba5-43cc-b993-ccbeae722f3f")
+	)
+	(wire
+		(pts
+			(xy 88.9 190.5) (xy 83.82 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1431a1c-9052-4a2f-9549-1c45dd090016")
+	)
+	(wire
+		(pts
+			(xy 114.3 76.2) (xy 121.92 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f17a8f2f-42b8-40b8-90ad-c7c9b78abbea")
+	)
+	(wire
+		(pts
+			(xy 114.3 195.58) (xy 121.92 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f45c00f1-6971-4b51-ad0f-066e1274174d")
+	)
+	(wire
+		(pts
+			(xy 284.48 38.1) (xy 299.72 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc93f55f-6a4b-4df2-8cab-5d96be70fb92")
+	)
+	(wire
+		(pts
+			(xy 114.3 93.98) (xy 121.92 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd9db4e8-a7a8-4013-88fd-df4bb83fc826")
+	)
+	(wire
+		(pts
+			(xy 101.6 40.64) (xy 119.38 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff73ef80-aa82-424c-be67-6eaddb21f3da")
+	)
+	(label "M2_SC5"
+		(at 121.92 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "017d6154-dc89-4a73-91e4-e78710dac0fd")
+	)
+	(label "M1_SC3"
+		(at 162.56 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "049c8d0b-c3ef-478f-b482-766de2221129")
+	)
+	(label "TOF4_INT"
+		(at 292.1 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "080e1b60-01c5-458a-b484-6c1747476e39")
+	)
+	(label "M2_SD7"
+		(at 121.92 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0977242a-01c9-45ae-aa92-c919350052df")
+	)
+	(label "M1_SD7"
+		(at 121.92 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d5b0021-be5e-4ab4-ad1c-a8719f2be25e")
+	)
+	(label "M1_SC0"
+		(at 121.92 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e0a9c51-6741-4f43-8c26-2c40c8c8a2a7")
+	)
+	(label "M1_SD0"
+		(at 162.56 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "142115c5-94c0-4d50-b774-5ec75c084192")
+	)
+	(label "SDA"
+		(at 48.26 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1596515b-af6e-46c5-8e7d-ce1ef3df50e2")
+	)
+	(label "M2_SC0"
+		(at 121.92 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15d93fd5-43ea-43a5-98f3-e2051f188636")
+	)
+	(label "M2_SD4"
+		(at 345.44 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18d6bc46-161e-4ad6-a1c8-d7505170ae07")
+	)
+	(label "M2_SD1"
+		(at 121.92 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a468739-4907-4b74-ad9f-5ab6e0f7b133")
+	)
+	(label "~{RESET}"
+		(at 81.28 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1a61272a-c80b-4563-979a-2a854a4db9f3")
+	)
+	(label "M2_SD0"
+		(at 284.48 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b773576-ef34-4429-9541-979c81cee92f")
+	)
+	(label "M1_SD5"
+		(at 121.92 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c21f374-4e85-47dc-b75d-c3071eee1e74")
+	)
+	(label "M1_SD3"
+		(at 121.92 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e225c1b-6f83-40ff-9abc-da52bc48abea")
+	)
+	(label "M2_SD2"
+		(at 284.48 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2510b62c-c1d5-48e6-a273-02fc55e87c62")
+	)
+	(label "M2_SD6"
+		(at 345.44 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "255e42c2-da36-412f-859d-95b083cd2031")
+	)
+	(label "M1_SD5"
+		(at 223.52 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2832ca45-5a36-4df2-9eee-f0328711888b")
+	)
+	(label "TOF1_INT"
+		(at 40.64 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a7242e7-060d-4d0f-93f2-dc7acff645cf")
+	)
+	(label "M1_SD4"
+		(at 121.92 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b1c5ede-56ea-4894-a5c5-b18b5ecdc141")
+	)
+	(label "M2_SC4"
+		(at 345.44 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b920e0f-c878-4f42-a981-ac1c54c570d0")
+	)
+	(label "M1_SD6"
+		(at 223.52 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f68ce90-c9e7-4a5e-80b6-646be288f4db")
+	)
+	(label "M2_SC3"
+		(at 121.92 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2fd1bcf0-e7f9-4e33-9463-40190917bf12")
+	)
+	(label "TOF_XSHUT"
+		(at 292.1 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "35803f1d-b270-4661-898e-e5d47cfcd2ea")
+	)
+	(label "M1_SC1"
+		(at 121.92 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36d28a17-9a2a-4c2c-86d9-aa939747d597")
+	)
+	(label "M2_SD4"
+		(at 121.92 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "385975d5-63a9-4729-823a-cc033beebdf1")
+	)
+	(label "TOF_XSHUT"
+		(at 292.1 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3971f748-40f1-4c16-9227-c2c1240355b2")
+	)
+	(label "TOF_XSHUT"
+		(at 231.14 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3edc2817-44bc-4310-b9e8-7f8b9a6dab38")
+	)
+	(label "TOF_XSHUT"
+		(at 231.14 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3f156708-2bc1-4eb5-b621-067f90721247")
+	)
+	(label "M1_SD6"
+		(at 121.92 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "43b9c902-9c35-47f0-86d5-1cf996bb161f")
+	)
+	(label "M1_SC5"
+		(at 223.52 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4430d5ef-5f6a-481b-aeab-95f1eeeaf06f")
+	)
+	(label "M2_SD1"
+		(at 284.48 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "452fce6b-c1f3-48e2-b272-020d0acf4b04")
+	)
+	(label "M2_SC1"
+		(at 121.92 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e40e380-11ef-43ea-9d17-e3ad30c0b4e3")
+	)
+	(label "M1_SC7"
+		(at 121.92 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5010c338-3b9c-41fc-bd55-fa4ef8876761")
+	)
+	(label "M2_SD6"
+		(at 121.92 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "503c3afb-2d08-421b-8d22-890076ab9ca5")
+	)
+	(label "TOF_XSHUT"
+		(at 231.14 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5664f83b-9b49-41d1-a671-3c400f9b0b2d")
+	)
+	(label "SCL"
+		(at 81.28 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5767b5e3-4180-4742-98a0-3be05937c95c")
+	)
+	(label "M2_SC6"
+		(at 121.92 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a0dc40c-c8e6-45ac-b05d-e4e00a47235a")
+	)
+	(label "SDA"
+		(at 81.28 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5da6980a-0e50-4000-8a31-c1bbde79113e")
+	)
+	(label "TOF5_INT"
+		(at 292.1 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5e049679-f542-4ca0-82b9-acd8d889117b")
+	)
+	(label "M1_SC1"
+		(at 162.56 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61a88452-ed7a-4775-a778-123b73943ac9")
+	)
+	(label "SCL"
+		(at 81.28 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "636f9539-e394-47bf-8126-0e60a2b58885")
+	)
+	(label "M1_SC4"
+		(at 121.92 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63b04ead-f41f-4f3c-ae61-480636767044")
+	)
+	(label "M2_SC4"
+		(at 121.92 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ccaec0b-eff2-4475-9f75-0fe7babe38b2")
+	)
+	(label "M1_SC5"
+		(at 121.92 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ee0c691-991d-4c3f-be1d-fc998cd26a91")
+	)
+	(label "M2_SC2"
+		(at 284.48 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "754162b4-8933-4827-8e4d-0607ca808c3e")
+	)
+	(label "~{RESET}"
+		(at 81.28 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7693fd5c-52d2-4177-be5c-9c343e2b4f52")
+	)
+	(label "TOF4_INT"
+		(at 40.64 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77c4bc24-f704-4704-99c7-cd8ae078c9bd")
+	)
+	(label "M2_SC0"
+		(at 284.48 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7873da5d-e5c4-49b3-9ff1-4ec6b7ddfefe")
+	)
+	(label "M1_SD3"
+		(at 162.56 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b63ec37-b5c7-4ed2-a0b2-407699479c56")
+	)
+	(label "M1_SC7"
+		(at 223.52 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7be6afcb-e054-466e-995f-14f26d6a0a04")
+	)
+	(label "M2_SD3"
+		(at 284.48 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7df1fe2d-045c-46d7-b05c-82a1c0b38fc8")
+	)
+	(label "M1_SD2"
+		(at 121.92 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f11bb27-2d61-437b-a93b-5010d0803618")
+	)
+	(label "SDA"
+		(at 81.28 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "81467e47-44d9-4031-8bff-758c15202e9d")
+	)
+	(label "M2_SD0"
+		(at 121.92 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "832d5ad3-8151-45ec-8035-8bce09d3f19b")
+	)
+	(label "M2_SC2"
+		(at 121.92 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87cac7ab-6caa-455c-b487-8fb0510755bf")
+	)
+	(label "M1_SD7"
+		(at 223.52 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f3739b4-7c81-405b-bcde-f25156496788")
+	)
+	(label "~{RESET}"
+		(at 48.26 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f9693d0-378f-4a02-9a2b-4670d73f676b")
+	)
+	(label "M1_SD2"
+		(at 162.56 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90e4fd93-7f64-4cb7-a709-7bf163eb9dc7")
+	)
+	(label "M1_SD0"
+		(at 121.92 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9210578d-5422-4265-8fde-79b0c8b1849b")
+	)
+	(label "M1_SC6"
+		(at 121.92 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "930413b1-615c-4689-964f-61c6202780f5")
+	)
+	(label "M2_SD3"
+		(at 121.92 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95854f38-36dd-41c6-8ff8-05deaff04ea4")
+	)
+	(label "M2_SC6"
+		(at 345.44 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c8b6785-4783-4e98-af9e-94ca5afbdff1")
+	)
+	(label "M2_SC5"
+		(at 345.44 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d5d237b-90b2-468b-87d7-51b27e84e79f")
+	)
+	(label "M1_SC6"
+		(at 223.52 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a49938db-9523-4cab-bf1d-75715ba3d116")
+	)
+	(label "M2_SD7"
+		(at 345.44 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9cc3259-6bd9-4113-af18-fab54f1e03f7")
+	)
+	(label "TOF_XSHUT"
+		(at 48.26 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aaeb474e-a0bf-4359-80b8-c628182a5feb")
+	)
+	(label "M2_SC7"
+		(at 345.44 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aba71313-0ff0-4952-b0f2-6f0e9b58a4cd")
+	)
+	(label "TOF6_INT"
+		(at 40.64 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "acae2c7d-18f0-493a-a6a0-82fca3dd3c69")
+	)
+	(label "TOF1_INT"
+		(at 231.14 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "acb01585-2c5f-4877-9774-6d348830f36a")
+	)
+	(label "M1_SD1"
+		(at 162.56 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad9d53ff-a899-406a-bf9f-810356f26289")
+	)
+	(label "M2_SC3"
+		(at 284.48 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b42d35c3-9ac2-4df9-a57c-d3c83ba2d276")
+	)
+	(label "TOF6_INT"
+		(at 292.1 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b4480782-6695-446d-a6cd-9850d6cf9818")
+	)
+	(label "TOF3_INT"
+		(at 40.64 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5cf113e-1a05-4734-828f-92fda47392cc")
+	)
+	(label "TOF2_INT"
+		(at 40.64 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8a77bd8-8131-4065-b6f2-3bf893da4684")
+	)
+	(label "M2_SC7"
+		(at 121.92 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8d5e30d-22fb-4083-9753-b20171d53229")
+	)
+	(label "M2_SD5"
+		(at 345.44 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd9731ec-e47e-4c4e-abb2-a2b683e6852c")
+	)
+	(label "TOF_XSHUT"
+		(at 292.1 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "be799b42-2f1a-4a3c-ae8f-0588ba527229")
+	)
+	(label "M1_SD4"
+		(at 223.52 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cee20fe4-bfb7-4776-925e-d6e7ded91699")
+	)
+	(label "SCL"
+		(at 48.26 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cfcbe5fb-a8d6-4242-b045-4247a824889d")
+	)
+	(label "M2_SD2"
+		(at 121.92 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d64e2535-b045-4740-8178-6dbfd0450d0e")
+	)
+	(label "M1_SD1"
+		(at 121.92 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d705b42f-937c-4607-91cf-3a6a263314ca")
+	)
+	(label "M2_SD5"
+		(at 121.92 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d76238fc-ff63-474d-b144-9b4eba02b405")
+	)
+	(label "M2_SC1"
+		(at 284.48 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9acd7d3-1131-417d-b7a1-df0b254f3a7e")
+	)
+	(label "TOF2_INT"
+		(at 231.14 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df7daee1-50ca-4b33-a22a-a83c8d3556e2")
+	)
+	(label "TOF3_INT"
+		(at 231.14 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfde08dc-42dd-4ad1-b244-1840a78830b8")
+	)
+	(label "M1_SC2"
+		(at 121.92 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e702061a-d778-4822-a4b7-0e49a9aab8b9")
+	)
+	(label "TOF5_INT"
+		(at 40.64 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef8faf26-815a-4a05-b391-057334bd15bc")
+	)
+	(label "M1_SC0"
+		(at 162.56 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2e4b8aa-34ce-42c8-8dd7-86b8b6acbcba")
+	)
+	(label "M1_SC3"
+		(at 121.92 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4cf504a-58cd-452d-98a3-665d463beb97")
+	)
+	(label "M1_SC4"
+		(at 223.52 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9082dae-5f9c-4796-b5a6-5cbd6d2b3723")
+	)
+	(label "M1_SC2"
+		(at 162.56 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff6cb10e-9fe3-4786-acf1-325dda6b6216")
+	)
+	(hierarchical_label "~{RESET}"
+		(shape input)
+		(at 30.48 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1073760f-ef45-48fe-b4a3-c111e1549ab6")
+	)
+	(hierarchical_label "TOF2_INT"
+		(shape output)
+		(at 30.48 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "135eddd1-e49f-4666-a144-ef27fa07cc80")
+	)
+	(hierarchical_label "TOF1_INT"
+		(shape output)
+		(at 30.48 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "22c788eb-9bbf-4f2d-994c-4cb052fbf6c0")
+	)
+	(hierarchical_label "TOF3_INT"
+		(shape output)
+		(at 30.48 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2688328d-affd-4ffa-aba1-9d87d9977ab7")
+	)
+	(hierarchical_label "TOF5_INT"
+		(shape output)
+		(at 30.48 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "32dbf6d0-4ce5-4856-b488-dca8e08d26ba")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 30.48 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "69eb2aba-c494-4041-8c57-04a24eb819ca")
+	)
+	(hierarchical_label "+3V3"
+		(shape passive)
+		(at 30.48 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9da78ab6-60c4-464e-8d23-239b63968cb4")
+	)
+	(hierarchical_label "TOF4_INT"
+		(shape output)
+		(at 30.48 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9f3a1a04-b6a4-486f-9bc3-7a24bb8f005e")
+	)
+	(hierarchical_label "TOF_XSHUT"
+		(shape output)
+		(at 30.48 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac5706af-1c37-4481-b969-4bda95251543")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 30.48 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bf5338b9-d171-47cd-aba7-4d282d5b349a")
+	)
+	(hierarchical_label "TOF6_INT"
+		(shape output)
+		(at 30.48 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb435cff-3708-4326-9bc4-408c036e00e7")
+	)
+	(hierarchical_label "SCL"
+		(shape input)
+		(at 30.48 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f05d8578-3a99-492a-a86c-66d4cf07952f")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 243.84 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "011446b3-c66c-43c0-b712-58c22d83dd21")
+		(property "Reference" "J9"
+			(at 243.84 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TOF_3"
+			(at 243.84 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 243.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "763549c9-cdc0-428a-ad8d-c169c3c11d3d")
+		)
+		(pin "2"
+			(uuid "5daf92c5-3e54-4a29-bf4e-e35ac4e8b08f")
+		)
+		(pin "3"
+			(uuid "c170117e-f2dd-490f-bc2c-daf238414d11")
+		)
+		(pin "4"
+			(uuid "8a97096e-a9ee-4135-bfc0-7e60d17dd4c3")
+		)
+		(pin "5"
+			(uuid "44f85fba-993d-4899-9812-98c44149df4c")
+		)
+		(pin "6"
+			(uuid "62f1c8ad-568f-48a5-bde0-1e02665f0ead")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 78.74 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0214aa29-19e6-4c86-a108-cb4cf7b02c36")
+		(property "Reference" "R4"
+			(at 80.645 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 80.645 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 78.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d4d92b6-53c7-4a88-8675-8c24e85363e3")
+		)
+		(pin "2"
+			(uuid "5e19f569-e9a6-4047-b44e-b5b8cfd2e36a")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 360.68 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "062adb0f-8e98-47dd-8a9b-f5a3387fd952")
+		(property "Reference" "#PWR42"
+			(at 360.68 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 357.378 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd4e8ef2-2661-44f7-b13e-1b8e98cc0c27")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR42")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 360.68 35.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "088acd7e-464a-4fc0-8d78-d2cdde17caee")
+		(property "Reference" "#PWR41"
+			(at 360.68 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 357.378 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce9e88ea-b821-4b7b-8531-0f56d3d1e334")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR41")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 365.76 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d8f6339-1f2a-454b-a903-9f5f59b17858")
+		(property "Reference" "J16"
+			(at 365.76 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "QWIIC_SPARE"
+			(at 365.76 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+			(at 365.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 365.76 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e1d8a97-9d37-4ace-8f05-25d399ac2e25")
+		)
+		(pin "2"
+			(uuid "3dfd18a0-19ed-4a8a-88ff-8054d8d85cc6")
+		)
+		(pin "3"
+			(uuid "1836a9e4-aa6c-4d81-ab10-d2029c93dcfe")
+		)
+		(pin "4"
+			(uuid "8e3266c1-9105-40cd-8200-1d75a8b28856")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 304.8 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14c3bcfe-327f-4277-a88a-2c9189f226bb")
+		(property "Reference" "J10"
+			(at 304.8 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TOF_4"
+			(at 304.8 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 304.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9eb096c-8d9e-4a56-80d0-54f1e802b48d")
+		)
+		(pin "2"
+			(uuid "2570a8d5-b30b-4c89-83ae-7971e4e5f825")
+		)
+		(pin "3"
+			(uuid "643e3378-3c57-4cb4-ba09-1f762a9cc6ad")
+		)
+		(pin "4"
+			(uuid "21ef6893-5b27-466b-8dfb-95f5861da3e4")
+		)
+		(pin "5"
+			(uuid "e4bfdcf3-0789-488b-ab9d-fb99160102bb")
+		)
+		(pin "6"
+			(uuid "3604a683-2e87-4358-9509-41e2753260b8")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 137.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17e28856-5c9a-4309-9703-9f77b7133e1a")
+		(property "Reference" "#PWR22"
+			(at 177.8 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 174.498 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b9b097f-e045-471a-956d-6efc05d4bdff")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR22")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19f85765-09b0-4f99-872d-5f260ac4ced9")
+		(property "Reference" "#PWR17"
+			(at 177.8 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 174.498 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46907410-121e-4e84-9905-5759009179b8")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR17")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1afe3ed4-6d2c-4a8d-94ab-69e6a052e853")
+		(property "Reference" "#PWR01"
+			(at 83.82 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9ca7d32-0891-43a9-bd8b-eb7b8393cac5")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 119.38 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "253299b0-2e5c-4214-b96b-337fa526b803")
+		(property "Reference" "C1"
+			(at 121.92 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 121.92 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 119.38 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7018e622-b1c7-45df-984d-d59315a2ebc8")
+		)
+		(pin "2"
+			(uuid "fe820533-7238-40c5-8857-b531c6113535")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 304.8 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b434ce2-3904-48ca-9c3c-eb2ff19a17fb")
+		(property "Reference" "J11"
+			(at 304.8 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TOF_5"
+			(at 304.8 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 304.8 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a11f9d99-9863-4273-a63f-430f21c0f4f8")
+		)
+		(pin "2"
+			(uuid "0bb2ef90-624f-4eab-be38-07d476ad837a")
+		)
+		(pin "3"
+			(uuid "0ca7be0b-d7d8-4d52-b9a4-de2f0e55b1ed")
+		)
+		(pin "4"
+			(uuid "77782b61-2773-4687-97fc-6baac769016e")
+		)
+		(pin "5"
+			(uuid "10b5fc7a-bde8-4b43-a571-5f56c6266ce2")
+		)
+		(pin "6"
+			(uuid "fc5c2317-9ded-4b24-844e-db8b500b9829")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 299.72 68.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2e13d7f3-0480-4fa1-80b8-a1a9ea793c3c")
+		(property "Reference" "#PWR35"
+			(at 299.72 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 296.418 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7aa0d0b1-ec98-4c39-a735-8ab7e6d77426")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR35")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 134.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30623372-3a0d-4d36-bfc9-d35a5e03e308")
+		(property "Reference" "#PWR31"
+			(at 238.76 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 235.458 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db429ece-10ca-47fc-9013-32cda75e6713")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR31")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 55.88 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36d3391f-06e8-43c6-9d14-e679ba54c9e8")
+		(property "Reference" "#PWR12"
+			(at 55.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 55.88 110.744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "023fff13-9c7c-46e8-a5d7-e3cb0a7b1175")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR12")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 243.84 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e7198f5-d887-43f9-9ff3-2ddc2a0895e9")
+		(property "Reference" "J8"
+			(at 243.84 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TOF_2"
+			(at 243.84 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 243.84 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4964e5b6-a63a-4991-87da-e205d8064309")
+		)
+		(pin "2"
+			(uuid "59f50e79-9c82-4312-8336-26fc87b94076")
+		)
+		(pin "3"
+			(uuid "b231a1cc-4b7f-4523-ac98-3b7c2b2d8107")
+		)
+		(pin "4"
+			(uuid "f7951d52-1884-45a8-a976-6aca6c8ff0de")
+		)
+		(pin "5"
+			(uuid "7be4ce43-0b9b-4dea-a4c3-778f46cb7631")
+		)
+		(pin "6"
+			(uuid "ef9f877c-b21e-454d-9230-53875677d3b3")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 63.5 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43074ff1-f090-4758-ad68-2757bd2e90c7")
+		(property "Reference" "#PWR13"
+			(at 63.5 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 63.5 110.744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2826bb02-ad27-465d-bcd2-71c52ec58293")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR13")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 119.38 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "44173b1c-c4d1-401a-b70f-f4a7f665bb99")
+		(property "Reference" "C2"
+			(at 121.92 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 121.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 119.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5527b3c-3752-49ce-aeb5-b73cd067c3b3")
+		)
+		(pin "2"
+			(uuid "5921f93e-cc5c-47c9-b927-bf3f6fc1b9a9")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 365.76 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49fa1bb4-def9-4a46-a038-21a046f8e8e4")
+		(property "Reference" "J17"
+			(at 365.76 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "QWIIC_SPARE"
+			(at 365.76 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+			(at 365.76 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 365.76 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef8da935-09ff-496e-bfea-8087955e5cc7")
+		)
+		(pin "2"
+			(uuid "4f2d409d-f5b8-4542-8575-f28285b54ada")
+		)
+		(pin "3"
+			(uuid "7584e00b-f6b5-4e39-bc85-2668d426fab8")
+		)
+		(pin "4"
+			(uuid "39f3a819-6382-4fdb-b46f-160f847f93d8")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 38.1 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e2f1fba-18f2-43e8-9dbe-c21d9e50a982")
+		(property "Reference" "#PWR16"
+			(at 177.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 174.498 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "528b5502-85f1-47b2-9c00-9b0b41febdbb")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR16")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "522bec9f-cf23-4b9e-b5ba-b7203f52a2cd")
+		(property "Reference" "#PWR04"
+			(at 101.6 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a41e149-553a-4082-ba10-b2cf978eb977")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 304.8 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52d115b8-8cd8-40ed-8a32-fb7d0fe63d17")
+		(property "Reference" "J13"
+			(at 304.8 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LIS2MDL"
+			(at 304.8 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+			(at 304.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73604c58-503a-4b3b-b17f-49214f59b0d6")
+		)
+		(pin "2"
+			(uuid "d9d6c900-ee5a-40e5-9e1c-39fd1f98b7a1")
+		)
+		(pin "3"
+			(uuid "cf29b1c0-fef6-48ee-808d-6df9efc48bb0")
+		)
+		(pin "4"
+			(uuid "60b88ffe-51da-4815-8aae-a877fa1e09b7")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 83.82 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57e076a2-095a-457b-bddf-73d1faf805ae")
+		(property "Reference" "#PWR05"
+			(at 83.82 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 83.82 184.404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e12a4aa4-1f24-4a32-a184-f81cba405793")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 299.72 33.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a90d7ae-52cc-4a7c-a990-9b7688389a03")
+		(property "Reference" "#PWR32"
+			(at 299.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 296.418 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a78d4d0-cdc1-41f5-9481-782589c0b4fb")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR32")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 182.88 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bcc888a-a12e-43a7-b700-e22a346e7b26")
+		(property "Reference" "J5"
+			(at 182.88 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "COLOUR_4"
+			(at 182.88 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+			(at 182.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d76c4075-eb8b-471f-ad80-870d760a8e8f")
+		)
+		(pin "2"
+			(uuid "fc1a1b27-90fb-4481-a691-257e254ba782")
+		)
+		(pin "3"
+			(uuid "79b6aab7-73fb-4ad2-b761-a91b8e885693")
+		)
+		(pin "4"
+			(uuid "858150b3-2e4c-49d2-a523-697b2f5957f6")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TCA9548A:TCA9548APW")
+		(at 101.6 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bfc0937-e62a-43a4-a2d3-e9a442bbf0b2")
+		(property "Reference" "U1"
+			(at 104.14 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TCA9548APW"
+			(at 104.14 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+			(at 101.6 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tca9548a.pdf"
+			(at 101.6 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "23"
+			(uuid "7d4c0839-b498-49ef-9586-5a3a10ac8e61")
+		)
+		(pin "22"
+			(uuid "977dac4f-3f9f-4180-bd0d-f0cd44c0f17c")
+		)
+		(pin "3"
+			(uuid "62daaec9-307e-4cb8-b2fd-8f75db80ceac")
+		)
+		(pin "1"
+			(uuid "c760d30e-9621-4f9d-b432-22c169c5f184")
+		)
+		(pin "2"
+			(uuid "08c323d9-dec2-4723-8bc1-feee38609637")
+		)
+		(pin "21"
+			(uuid "e53f3be8-3381-401c-b488-a9eb360d1d11")
+		)
+		(pin "4"
+			(uuid "f99a1da5-b61a-44ba-9915-2c0ac1e3d69f")
+		)
+		(pin "5"
+			(uuid "7885bafc-ac11-452d-943f-8efa47d67fb6")
+		)
+		(pin "6"
+			(uuid "3d8f3f46-d1f7-45e1-98c3-33fb3b1fa503")
+		)
+		(pin "7"
+			(uuid "6d50c3d9-7624-4ff1-b378-525610e1779a")
+		)
+		(pin "8"
+			(uuid "a8c76005-b5f8-46b6-bd72-f42691a4e939")
+		)
+		(pin "9"
+			(uuid "aa488529-7154-4cb4-a2c6-5b6f4b82d0f9")
+		)
+		(pin "10"
+			(uuid "19622a3b-cb50-40c1-86f8-ac7ac25c844b")
+		)
+		(pin "11"
+			(uuid "7fbc2a7f-b416-4d69-9364-3acb0298fb4c")
+		)
+		(pin "13"
+			(uuid "5f3194f7-ad3e-4579-a99b-8d826eb29512")
+		)
+		(pin "14"
+			(uuid "120101bf-9778-483a-9ed3-0b00fbc97f52")
+		)
+		(pin "15"
+			(uuid "35aed579-a51d-45a0-8837-95ecdb29215b")
+		)
+		(pin "16"
+			(uuid "55e0a010-7704-4b50-9f5b-18b3f9ea36af")
+		)
+		(pin "17"
+			(uuid "e59c42f3-8265-4bf2-b028-f9648b212d8e")
+		)
+		(pin "18"
+			(uuid "6e0a7a58-1a66-461b-bd2a-8da7f46182cd")
+		)
+		(pin "19"
+			(uuid "8fe3760c-530c-4816-b21b-5456ff2ca427")
+		)
+		(pin "20"
+			(uuid "7652df3b-5fa7-48ac-b0d0-917c6d1b675b")
+		)
+		(pin "24"
+			(uuid "f5a3bd9c-e869-4cf6-bb90-753aa80831c6")
+		)
+		(pin "12"
+			(uuid "c603a334-236d-4d17-96ca-0e594ee2af08")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 360.68 33.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ce24970-4013-40df-90bf-ea5196b12eb0")
+		(property "Reference" "#PWR40"
+			(at 360.68 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 357.378 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81fd6cae-4449-4ee3-9f6e-fd2754ebeabe")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR40")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 238.76 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6235d362-6a70-4802-954e-21b24daef5df")
+		(property "Reference" "#PWR30"
+			(at 238.76 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 235.458 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91b04271-03b7-4acb-a165-9ce87fdee09a")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR30")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 38.1 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6303a105-7660-4cfe-9079-f71e607d663a")
+		(property "Reference" "#PWR24"
+			(at 238.76 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 235.458 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c93f8543-300e-4c33-b2d3-d0b3d21e11b8")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR24")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 365.76 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "637ac9ae-c035-4158-bbb7-ea774724a477")
+		(property "Reference" "J15"
+			(at 365.76 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "QWIIC_SPARE"
+			(at 365.76 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+			(at 365.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 365.76 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c70b2a4a-8b8f-45d2-ba20-ded138786b9d")
+		)
+		(pin "2"
+			(uuid "b8f0a22c-7dce-421a-8cb4-da6e893b3079")
+		)
+		(pin "3"
+			(uuid "6972e03a-78ce-43ac-be54-251da0cf51d2")
+		)
+		(pin "4"
+			(uuid "8ef94dc4-9d22-49fd-90c1-de9659ea1773")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 35.56 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64863fb1-9487-4132-b3b2-273b1d164e97")
+		(property "Reference" "#PWR10"
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 35.56 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e02c61e8-b9f5-4672-b163-122398786d44")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR10")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70c05635-778f-4eab-b65f-f7404d111835")
+		(property "Reference" "#PWR23"
+			(at 177.8 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 174.498 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ade2e69-5338-4563-a580-717b0b072087")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR23")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 182.88 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76b680b2-46cc-41a1-bdef-27a9e782cb99")
+		(property "Reference" "J3"
+			(at 182.88 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "COLOUR_2"
+			(at 182.88 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+			(at 182.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52e9e374-1151-4f67-a164-27daab8ca119")
+		)
+		(pin "2"
+			(uuid "e5c0b3ba-cd35-4ba6-b56d-9bd143a9d418")
+		)
+		(pin "3"
+			(uuid "2e0387df-61bf-41af-a29e-4f5309f0ad26")
+		)
+		(pin "4"
+			(uuid "90af65fd-6a1b-4049-b95a-149ffae97f48")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 304.8 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76e15d91-577c-4ab7-8118-bc31d1b68aec")
+		(property "Reference" "J12"
+			(at 304.8 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TOF_6"
+			(at 304.8 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 304.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e65e2f40-5e30-4e7b-95d9-52de96deff96")
+		)
+		(pin "2"
+			(uuid "8c4f37c1-7166-435d-85d7-480e09c6c2be")
+		)
+		(pin "3"
+			(uuid "07ee85fa-3415-4c7d-b238-41b38f40a779")
+		)
+		(pin "4"
+			(uuid "6361014d-70d0-482c-9989-8bc53c354cc0")
+		)
+		(pin "5"
+			(uuid "30cdb180-7a01-4281-8b25-4cbab8f751fa")
+		)
+		(pin "6"
+			(uuid "92e5762b-afd1-4a78-ba1b-4960cb1065ab")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 101.6 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "779aba49-c0ef-4ce8-b6fe-3fe16ac91116")
+		(property "Reference" "#PWR07"
+			(at 101.6 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 101.6 143.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb859ee5-df06-42e6-9a34-37aefa26ed47")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 182.88 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7daa5945-a771-451c-b16d-ec160e086125")
+		(property "Reference" "J2"
+			(at 182.88 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "COLOUR_1"
+			(at 182.88 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+			(at 182.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a65fa925-b082-4b1b-8a60-7ac091858b0f")
+		)
+		(pin "2"
+			(uuid "0dd6b7aa-baee-4f17-a998-9a2cb29485d2")
+		)
+		(pin "3"
+			(uuid "ad906411-6cce-4686-b48d-97faaa7e2478")
+		)
+		(pin "4"
+			(uuid "d6032a8a-168e-4df3-9372-206e87bc57aa")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 243.84 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80c9601b-5de0-4bf4-bedd-de44215f17d6")
+		(property "Reference" "J7"
+			(at 243.84 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TOF_1"
+			(at 243.84 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 243.84 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "313e5c76-8e55-461f-aaad-a531e95ededf")
+		)
+		(pin "2"
+			(uuid "70f2264f-2d71-4646-ae74-1efc2e3aaa8f")
+		)
+		(pin "3"
+			(uuid "6dda5654-de02-41e0-9a80-b5d2b2060fed")
+		)
+		(pin "4"
+			(uuid "2de9b826-95bf-4ce3-b271-6bebc70a3510")
+		)
+		(pin "5"
+			(uuid "1710c347-d233-4d34-be27-960ba04f8e08")
+		)
+		(pin "6"
+			(uuid "bfc9d41e-382b-4476-87c5-e35bff1b2acf")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 238.76 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81a34f80-70b2-4c47-ba31-af426d22fea1")
+		(property "Reference" "#PWR26"
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 235.458 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e9e91f3-b352-48ea-8c78-a24618d1eea9")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR26")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 365.76 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81bf0eb0-f236-451c-b703-bbd0413322fe")
+		(property "Reference" "J14"
+			(at 365.76 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "QWIIC_SPARE"
+			(at 365.76 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+			(at 365.76 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 365.76 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc368f3c-19bf-484e-a798-1ea047581580")
+		)
+		(pin "2"
+			(uuid "b0c00771-9737-4245-9473-a3ab5ad15eb0")
+		)
+		(pin "3"
+			(uuid "9527bab0-0a92-433c-a8fa-4404c3f3acd4")
+		)
+		(pin "4"
+			(uuid "2cc6d747-82a6-4306-98b9-8317a5164a4e")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 299.72 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87580a0d-90ed-40ee-9874-5377b39c344d")
+		(property "Reference" "#PWR36"
+			(at 299.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 296.418 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "198a9089-a402-4c9e-a927-c4c8e4760cce")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR36")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 71.12 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a3886d7-ad06-4fb4-9ade-65e0dd04da08")
+		(property "Reference" "#PWR18"
+			(at 177.8 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 174.498 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "204b65d1-60d6-4565-8195-ad797f8b8fd1")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TCA9548A:TCA9548APW")
+		(at 101.6 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8aab9ef8-918b-4516-972c-d2a0ceea4323")
+		(property "Reference" "U2"
+			(at 104.14 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TCA9548APW"
+			(at 104.14 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+			(at 101.6 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tca9548a.pdf"
+			(at 101.6 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "23"
+			(uuid "e83ee8ed-2c60-4d18-b3c1-1a84d48a98c8")
+		)
+		(pin "22"
+			(uuid "13b4dbb7-d916-4403-8d19-508140422511")
+		)
+		(pin "3"
+			(uuid "335fb9ec-212b-477c-a5b6-8906dc01ebcc")
+		)
+		(pin "1"
+			(uuid "682a7462-08bb-4236-a30f-b4694c63cd82")
+		)
+		(pin "2"
+			(uuid "fc538054-2cb6-4006-8c54-f5af98ef6992")
+		)
+		(pin "21"
+			(uuid "272654a1-8219-4c0d-8168-1da9f79015d7")
+		)
+		(pin "4"
+			(uuid "dfa2f185-f16d-4ffa-864c-4f51bee66cb9")
+		)
+		(pin "5"
+			(uuid "580fda0b-d48d-4873-910c-c132f032793d")
+		)
+		(pin "6"
+			(uuid "dd791952-df68-4b76-b8d5-958390f1a3a0")
+		)
+		(pin "7"
+			(uuid "f8098302-f102-4085-94cd-678dd5d60a8e")
+		)
+		(pin "8"
+			(uuid "502afaeb-fa0a-4a89-b1d9-a56e14598845")
+		)
+		(pin "9"
+			(uuid "06cc30dc-836e-442e-a962-6bf9c909c82e")
+		)
+		(pin "10"
+			(uuid "fb5eddc0-1ab2-4c93-9033-35269d16ab2e")
+		)
+		(pin "11"
+			(uuid "129750a2-f388-4152-87c7-fc3daa3ae3dc")
+		)
+		(pin "13"
+			(uuid "9941b990-8db8-4dae-b042-464d9aeea857")
+		)
+		(pin "14"
+			(uuid "5729487e-7dd5-4916-9104-f7bb529e0eb0")
+		)
+		(pin "15"
+			(uuid "97b0f0ee-47db-464d-83c8-5ba3314385ae")
+		)
+		(pin "16"
+			(uuid "f6e838eb-559c-40f7-bbb8-ec2307817793")
+		)
+		(pin "17"
+			(uuid "9d2c6402-877e-4296-ac83-7c5385fd8df4")
+		)
+		(pin "18"
+			(uuid "6f143770-517c-4626-9899-a57483c47c66")
+		)
+		(pin "19"
+			(uuid "64d1fe65-9616-495d-b717-d5672af24e61")
+		)
+		(pin "20"
+			(uuid "cef09d08-b047-4c2e-bdd1-3394cb89271e")
+		)
+		(pin "24"
+			(uuid "383c14ea-918a-4f7a-ae02-ec6f46889ce5")
+		)
+		(pin "12"
+			(uuid "da2c0300-bc76-4d07-819a-9b69f71048da")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 299.72 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "945f27ea-fa5e-44dd-9a76-bf497addf3d9")
+		(property "Reference" "#PWR37"
+			(at 299.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 296.418 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db745037-e49f-4067-8695-04ed4019c317")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR37")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 243.84 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "967d009e-619d-46f9-b602-c3fe3ee26db2")
+		(property "Reference" "J6"
+			(at 243.84 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "COLOUR_5"
+			(at 243.84 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+			(at 243.84 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "719141ef-1144-41e8-8941-4ba72a5ca022")
+		)
+		(pin "2"
+			(uuid "37f1a1a0-da45-4daa-a8e3-38897a76cabb")
+		)
+		(pin "3"
+			(uuid "4e4d6c22-2e46-4ea1-b7aa-502a2414d1dd")
+		)
+		(pin "4"
+			(uuid "15056fa8-0095-4749-9f3c-8a65f391b2ea")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 55.88 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "994c91da-0fc3-4995-9446-3513422bdcc4")
+		(property "Reference" "R1"
+			(at 57.785 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 57.785 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 55.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2dc7794-8b97-46c9-a73d-a2a79aaf2048")
+		)
+		(pin "2"
+			(uuid "ce552641-e20c-4f42-bf0a-234056c8a74e")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "998d71f0-c6a0-4f4d-9c4f-4acbf099935b")
+		(property "Reference" "#PWR19"
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 174.498 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8685dc08-eb64-422d-bd80-3d30e7f5338a")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR19")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 238.76 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0b266af-c4ec-413c-8b99-807fd516a606")
+		(property "Reference" "#PWR28"
+			(at 238.76 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 235.458 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da2bef7a-fcac-472f-8f37-8df04246c06d")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR28")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 299.72 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5dbb360-ef27-492a-8d95-678e9f80c77d")
+		(property "Reference" "#PWR38"
+			(at 299.72 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 296.418 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7835abc0-9c37-4e27-a4a1-01e87b513993")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR38")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a62ea7ef-3622-4ca9-ad04-884ce7c66297")
+		(property "Reference" "#PWR03"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "192351c6-31a4-4a22-a260-a319064e6723")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad253e50-6bf7-4e93-b590-5bd7cbee3864")
+		(property "Reference" "#PWR21"
+			(at 177.8 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 174.498 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d27f97ae-f044-4c60-9089-cfa6872f549d")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR21")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 182.88 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b26777b4-23c9-4d21-a470-f09dcbd99c6d")
+		(property "Reference" "J4"
+			(at 182.88 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "COLOUR_3"
+			(at 182.88 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+			(at 182.88 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a1d39ed-93fe-4223-931c-8ab50a8527e6")
+		)
+		(pin "2"
+			(uuid "73732eb0-b713-4a04-8004-b384b37b7ab0")
+		)
+		(pin "3"
+			(uuid "b0e130a1-a066-49c7-95c8-2734ffc5d1d4")
+		)
+		(pin "4"
+			(uuid "b5fa92ef-cfb0-4a1d-9695-0c938152d1a2")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 208.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b56132ba-9a97-4e84-9de2-5c7db77fb915")
+		(property "Reference" "#PWR09"
+			(at 101.6 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e00fc96f-6bb6-4e3a-90b6-3a245bc0d0ad")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 360.68 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b58ad004-85e6-44f8-8cca-7a3ce5450517")
+		(property "Reference" "#PWR46"
+			(at 360.68 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 357.378 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "772be527-f796-4743-a340-a3767990f9f0")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR46")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 101.6 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b797df71-2714-4ed2-b876-834a8932cf78")
+		(property "Reference" "#PWR02"
+			(at 101.6 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 101.6 37.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c4b234a-63c9-49f5-acd3-9a687556dba8")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 299.72 35.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9571c06-f152-4f6b-a44d-2109f06be765")
+		(property "Reference" "#PWR33"
+			(at 299.72 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 296.418 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d97a4e9b-17c4-4fe3-99bc-7191c7cb9da6")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR33")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 299.72 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4a5170f-99a4-4dbe-8828-b8d3e8b29427")
+		(property "Reference" "#PWR34"
+			(at 299.72 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 296.418 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e65dbb08-fca6-43a8-b56a-418310d013fd")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR34")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 238.76 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cae70e8b-e73b-41da-9a3b-57a3d0de0279")
+		(property "Reference" "#PWR25"
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 235.458 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "285946f7-d87d-482f-a360-17e584ca398a")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR25")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 71.12 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc0f4839-ab8b-4e0d-aa02-0828b812ea38")
+		(property "Reference" "#PWR14"
+			(at 71.12 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 71.12 110.744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6192ac1b-019a-423e-80bd-ba80f5536132")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR14")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 360.68 99.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ccec691a-a5bb-4c41-84e9-fc501be0027a")
+		(property "Reference" "#PWR44"
+			(at 360.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 357.378 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ad45ad3-a8b9-4c78-a0cc-1685247b868c")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR44")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 71.12 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db37a7d2-264a-4c7e-b39e-9f92f9161c89")
+		(property "Reference" "R3"
+			(at 73.025 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 73.025 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 71.12 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43cc89f3-33ab-43d8-8859-838121d3f0f5")
+		)
+		(pin "2"
+			(uuid "ef84ca63-2616-43ac-947a-733dc6b8e2e0")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e1e35dbe-f20b-4a2a-9d01-f9eaa3cb8a6e")
+		(property "Reference" "#PWR08"
+			(at 119.38 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "783bc6c5-c965-47a7-a399-e6d55932d9e7")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e55c4893-482d-4e02-90e0-b96622a30d9e")
+		(property "Reference" "#PWR11"
+			(at 35.56 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.56 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01c15374-4974-4a76-badd-8b87bd3cb4c6")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR11")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 63.5 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e57a1a8d-4d3c-4686-b0b9-92c00249b071")
+		(property "Reference" "R2"
+			(at 65.405 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 65.405 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 63.5 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6615f62e-4159-4cb0-8a88-205cb20ac083")
+		)
+		(pin "2"
+			(uuid "161a9b67-8485-42ff-bb38-4b4a2ee8fc20")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 104.14 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef2bd715-7c60-4e3d-8ba8-99b7db453bc1")
+		(property "Reference" "#PWR20"
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 174.498 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8cfbb1b-9a9a-42ae-a9e3-5bcf533c21db")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR20")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 360.68 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f11fb62a-3139-44fb-8304-0001c99496ab")
+		(property "Reference" "#PWR47"
+			(at 360.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 357.378 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73d3e9dd-31c3-4fef-b4d1-b5a560891334")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR47")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 360.68 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1b65ae0-66d9-4abc-91f4-b9cf5cb5a4f7")
+		(property "Reference" "#PWR43"
+			(at 360.68 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 357.378 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04a171aa-7e1a-4f25-80e8-b49aefc5bb49")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR43")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f58e5475-b79c-484c-af40-217c8ae0337b")
+		(property "Reference" "#PWR29"
+			(at 238.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 235.458 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d8ebab5-2b15-4d2c-a74e-3e1cfd620aad")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR29")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 360.68 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f70b824a-48f2-4cf8-b98d-b584b2a50491")
+		(property "Reference" "#PWR45"
+			(at 360.68 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 357.378 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a998f90-492d-43e3-988a-d31534a00061")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR45")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 78.74 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9a75398-3840-478d-a286-fb8240f4aa1c")
+		(property "Reference" "#PWR15"
+			(at 78.74 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 78.74 110.744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bba6be86-5ea0-4c97-91d6-7061d905c941")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR15")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fafca877-940d-4707-b1ba-c40208386556")
+		(property "Reference" "#PWR06"
+			(at 83.82 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a64b1238-0680-46c3-8c44-d8b889b5fcbb")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 299.72 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb7a2459-bca1-4615-838c-160f27a834be")
+		(property "Reference" "#PWR39"
+			(at 299.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 296.418 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d5c1a3e-ff38-4058-bfc5-b82ebf3b4cd9")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR39")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 68.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdc7a012-0016-4133-b1a2-291936c78377")
+		(property "Reference" "#PWR27"
+			(at 238.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 235.458 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "928598d6-a713-41da-b02d-d03b3880b81e")
+		)
+		(instances
+			(project "TCA9548A_sensor_hub"
+				(path "/04235630-77d9-4f4f-b832-d650bfa53ff0"
+					(reference "#PWR27")
+					(unit 1)
+				)
+			)
+			(project "pcb"
+				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/4e05866b-9f09-49cf-a162-89f3996b4def"
+					(reference "#PWR27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

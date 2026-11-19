@@ -2268,7 +2268,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08d60232-9876-433b-a705-4171b68d6356")
-		(property "Reference" "R30"
+		(property "Reference" "R11"
 			(at 52.07 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2330,7 +2330,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "R30")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -2347,7 +2347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2eee7b63-5308-4590-b1b5-65ece2954cec")
-		(property "Reference" "R33"
+		(property "Reference" "R14"
 			(at 80.01 65.278 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2409,7 +2409,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "R33")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -2427,7 +2427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3317f578-e1b3-4e7d-8802-8208ab28849c")
-		(property "Reference" "U10"
+		(property "Reference" "U4"
 			(at 99.314 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2533,7 +2533,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "U10")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -2551,7 +2551,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38e1137a-b0bd-42d5-b6dd-52782e569d1a")
-		(property "Reference" "C18"
+		(property "Reference" "C9"
 			(at 172.72 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2615,7 +2615,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "C18")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -2633,7 +2633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5516c018-063d-4085-baa0-7367abeec8e5")
-		(property "Reference" "C15"
+		(property "Reference" "C6"
 			(at 37.846 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2697,7 +2697,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "C15")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -2714,7 +2714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d752cc4-4b1c-4f26-9673-14ec89d39971")
-		(property "Reference" "R32"
+		(property "Reference" "R13"
 			(at 79.756 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2776,7 +2776,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "R32")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -2795,7 +2795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e949fa0-7e28-4a62-8426-90c825b86642")
-		(property "Reference" "R31"
+		(property "Reference" "R12"
 			(at 59.69 66.0401 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2859,7 +2859,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "R31")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -2877,7 +2877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89110b21-1f2a-4eef-a4d6-1fd7d39bb8d9")
-		(property "Reference" "C17"
+		(property "Reference" "C8"
 			(at 160.02 60.0709 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2941,7 +2941,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "C17")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -2958,7 +2958,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96cf21f0-45fd-4db6-a5b0-bac4dc05ae2d")
-		(property "Reference" "R35"
+		(property "Reference" "R16"
 			(at 113.03 65.278 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,7 +3020,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "R35")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -3038,7 +3038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98916910-5ec3-472b-a119-79c261595a52")
-		(property "Reference" "D6"
+		(property "Reference" "D1"
 			(at 140.97 52.0701 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3102,7 +3102,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "D6")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -3119,7 +3119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "def9f50c-78e6-48b6-adc1-40cc99dcef23")
-		(property "Reference" "R34"
+		(property "Reference" "R15"
 			(at 113.03 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3181,7 +3181,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "R34")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -3199,7 +3199,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e67d3d19-f5b5-4131-8d26-b047bdbfbd99")
-		(property "Reference" "C16"
+		(property "Reference" "C7"
 			(at 147.32 52.0701 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3263,7 +3263,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "C16")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -3281,7 +3281,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eac82419-268c-496f-b1c9-36b789112b91")
-		(property "Reference" "D7"
+		(property "Reference" "D2"
 			(at 156.21 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3365,7 +3365,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "D7")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -3382,7 +3382,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ebdd82ec-027d-4dfc-854e-ade67ecf21f6")
-		(property "Reference" "R36"
+		(property "Reference" "R17"
 			(at 165.1 46.228 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3444,7 +3444,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "R36")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -3462,7 +3462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff32a5d7-9f58-449f-8911-e8db70f2dae4")
-		(property "Reference" "Q3"
+		(property "Reference" "Q1"
 			(at 128.27 45.7201 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3562,7 +3562,7 @@
 		(instances
 			(project "pcb"
 				(path "/4ba8691f-1303-445c-830b-3ae8ae011d27/95103907-f98f-4aa8-bb61-cf93c0a1e99e"
-					(reference "Q3")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
