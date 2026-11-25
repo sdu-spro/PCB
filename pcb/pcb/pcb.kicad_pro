@@ -539,23 +539,45 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.25,
-        "name": "Motor",
-        "pcb_color": "rgb(161, 48, 255)",
+        "clearance": 0.3,
+        "name": "Power",
+        "pcb_color": "rgb(255, 226, 15)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.4,
+        "track_width": 3.0,
+        "tuning_profile": "",
+        "via_diameter": 2.0,
+        "via_drill": 1.0
+      },
+      {
+        "clearance": 0.3,
+        "name": "Motor",
+        "pcb_color": "rgb(161, 48, 255)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.0,
+        "tuning_profile": "",
+        "via_diameter": 2.0,
+        "via_drill": 1.0
+      },
+      {
+        "clearance": 0.3,
+        "name": "DriverGND",
+        "pcb_color": "rgb(255, 120, 0)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.0,
         "tuning_profile": "",
         "via_diameter": 2.0,
         "via_drill": 1.0
       },
       {
         "clearance": 0.25,
-        "name": "Power",
-        "pcb_color": "rgb(255, 226, 15)",
-        "priority": 1,
+        "name": "Rail",
+        "pcb_color": "rgb(0, 160, 255)",
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 2.55,
+        "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 2.0,
         "via_drill": 1.0
@@ -568,32 +590,48 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Motor",
-        "pattern": "*M1+(R)"
-      },
-      {
-        "netclass": "Motor",
-        "pattern": "*M1-(R)"
-      },
-      {
-        "netclass": "Motor",
-        "pattern": "*M2+(L)"
-      },
-      {
-        "netclass": "Motor",
-        "pattern": "*M2-(L)"
+        "netclass": "Power",
+        "pattern": "/Buck/Vin(12v)"
       },
       {
         "netclass": "Power",
-        "pattern": "*Vin(12V)"
+        "pattern": "/ina219/Vin(12v)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
+        "pattern": "/Motor Driver (R)/M1+(R)"
+      },
+      {
+        "netclass": "Motor",
+        "pattern": "/Motor Driver (R)/M1-(R)"
+      },
+      {
+        "netclass": "Motor",
+        "pattern": "/Motor Driver (L)/M2+(L)"
+      },
+      {
+        "netclass": "Motor",
+        "pattern": "/Motor Driver (L)/M2-(L)"
+      },
+      {
+        "netclass": "DriverGND",
         "pattern": "Net-(D6-A)"
       },
       {
-        "netclass": "Power",
+        "netclass": "DriverGND",
         "pattern": "Net-(D8-A)"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "/3.3V"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "/reg5v/5v"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "/reg5v_MCU/5v"
       }
     ]
   },

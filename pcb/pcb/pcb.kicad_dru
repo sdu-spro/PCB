@@ -1,0 +1,17 @@
+(version 1)
+
+# Keep logic/signal tracks out of the VNH7070BAS thermal copper (areas named VNH_THERMAL).
+# Only the 12 V, motor-output and driver-GND nets may run there; everything else must use
+# the escape channels left between the pours.
+(rule "VNH thermal pours: power nets only"
+	(condition "A.Type == 'track' && A.intersectsArea('VNH_THERMAL') && A.NetClass != 'Power' && A.NetClass != 'Motor' && A.NetClass != 'DriverGND'")
+	(constraint disallow track))
+
+(rule "VNH thermal pours: no foreign vias"
+	(condition "A.Type == 'via' && A.intersectsArea('VNH_THERMAL') && A.NetClass != 'Power' && A.NetClass != 'Motor' && A.NetClass != 'DriverGND'")
+	(constraint disallow via))
+
+# Wider clearance between 12 V / motor copper and everything else.
+(rule "HV clearance"
+	(condition "A.NetClass == 'Power' || A.NetClass == 'Motor' || A.NetClass == 'DriverGND'")
+	(constraint clearance (min 0.3mm)))
