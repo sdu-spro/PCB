@@ -76,7 +76,44 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "items_not_allowed|122500000|57000000|cf8aa0cd-e9aa-4693-bf03-b7543e3ee109|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "unconnected_items|120500000|119833170|F.Cu|4|bb8107fa-3010-4bf3-9a73-e362c252b651|212443d8-0fb9-4114-86b3-cf9b3dcf8201",
+          "Heat dissipation only"
+        ],
+        [
+          "unconnected_items|120500000|75999000|F.Cu|4|efe140a0-c39d-4405-8a9f-180baf2ce838|9ed39f64-28d4-44a5-9c99-3e67aa26fc5d",
+          "Heat dissipation only"
+        ],
+        [
+          "unconnected_items|124500000|113501000|F.Cu|4|e47e7c9d-436c-464d-a289-f03f7aafff72|f7f0ee25-097e-45d1-ac7b-5142f2b42722",
+          "Heat dissipation only"
+        ],
+        [
+          "unconnected_items|124500000|70001000|F.Cu|4|71b5fcf5-7594-4294-b5fc-0c08e88e4ce3|5a88ee35-be47-4414-808e-ddac6aad30ff",
+          "Heat dissipation only"
+        ],
+        [
+          "unconnected_items|124600000|113617953|F.Cu|4|5827643d-fd2c-49cb-822e-b0ab4797f785|e47e7c9d-436c-464d-a289-f03f7aafff72",
+          "Heat dissipation only"
+        ],
+        [
+          "unconnected_items|124600000|76467953|F.Cu|4|9ed39f64-28d4-44a5-9c99-3e67aa26fc5d|e67accfd-27a4-4e3e-897a-b9ec05c70190",
+          "Heat dissipation only"
+        ],
+        [
+          "unconnected_items|124741830|119375000|F.Cu|4|212443d8-0fb9-4114-86b3-cf9b3dcf8201|296e9d83-523c-4f96-8b2f-64d265b56082",
+          "Heat dissipation only"
+        ],
+        [
+          "unconnected_items|126671503|70400000|F.Cu|4|b5a9b020-0ac1-4373-b73b-22cadede4f84|71b5fcf5-7594-4294-b5fc-0c08e88e4ce3",
+          "Heat dissipation only"
+        ]
+      ],
       "meta": {
         "version": 2
       },
