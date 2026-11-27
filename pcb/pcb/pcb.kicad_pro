@@ -215,6 +215,7 @@
       "track_widths": [
         0.0,
         0.6,
+        1.0,
         1.5,
         2.5,
         3.0,
@@ -250,6 +251,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
         },
         {
           "diameter": 2.0,
@@ -540,17 +545,6 @@
       },
       {
         "clearance": 0.3,
-        "name": "Power",
-        "pcb_color": "rgb(255, 226, 15)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 3.0,
-        "tuning_profile": "",
-        "via_diameter": 2.0,
-        "via_drill": 1.0
-      },
-      {
-        "clearance": 0.3,
         "name": "Motor",
         "pcb_color": "rgb(161, 48, 255)",
         "priority": 1,
@@ -562,25 +556,25 @@
       },
       {
         "clearance": 0.3,
-        "name": "DriverGND",
-        "pcb_color": "rgb(255, 120, 0)",
-        "priority": 2,
+        "name": "Power",
+        "pcb_color": "rgb(255, 226, 15)",
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 2.0,
+        "track_width": 3.0,
         "tuning_profile": "",
-        "via_diameter": 2.0,
-        "via_drill": 1.0
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       },
       {
         "clearance": 0.25,
         "name": "Rail",
         "pcb_color": "rgb(0, 160, 255)",
-        "priority": 3,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
-        "via_diameter": 2.0,
-        "via_drill": 1.0
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -614,14 +608,6 @@
         "pattern": "/Motor Driver (L)/M2-(L)"
       },
       {
-        "netclass": "DriverGND",
-        "pattern": "Net-(D6-A)"
-      },
-      {
-        "netclass": "DriverGND",
-        "pattern": "Net-(D8-A)"
-      },
-      {
         "netclass": "Rail",
         "pattern": "/3.3V"
       },
@@ -632,6 +618,10 @@
       {
         "netclass": "Rail",
         "pattern": "/reg5v_MCU/5v"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+3V3"
       }
     ]
   },
@@ -640,7 +630,7 @@
       "idf": "",
       "netlist": "",
       "plot": "",
-      "specctra_dsn": "../../pcb2.dsn",
+      "specctra_dsn": "../../../../../Downloads/pcb2.dsn",
       "step": "",
       "vrml": ""
     },
