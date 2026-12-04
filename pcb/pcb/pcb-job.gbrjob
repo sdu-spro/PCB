@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.7"
+      "Version": "10.0.8"
     },
-    "CreationDate": "2026-11-09T13:11:59+01:00"
+    "CreationDate": "2026-11-29T16:33:50+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -24,12 +24,12 @@
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.25,
-      "PadToTrack": 0.25,
-      "TrackToTrack": 0.25,
-      "MinLineWidth": 0.3,
-      "TrackToRegion": 0.25,
-      "RegionToRegion": 0.25
+      "PadToPad": 0.2,
+      "PadToTrack": 0.2,
+      "TrackToTrack": 0.2,
+      "MinLineWidth": 0.225,
+      "TrackToRegion": 0.3,
+      "RegionToRegion": 0.3
     }
   ],
   "FilesAttributes": [
@@ -44,13 +44,13 @@
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pcb-F_Paste.gbr",
-      "FileFunction": "SolderPaste,Top",
+      "Path": "pcb-F_Silkscreen.gbr",
+      "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pcb-B_Paste.gbr",
-      "FileFunction": "SolderPaste,Bot",
+      "Path": "pcb-B_Silkscreen.gbr",
+      "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
